@@ -1,0 +1,7167 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1693f96724b528419dec20172ff4b8a, type: 3}
+  m_Name: paramore-thats_what_you_get
+  m_EditorClassIdentifier: Assembly-CSharp::ChartObject
+  title: paramore-thats_what_you_get
+  clip: {fileID: 0}
+  audioOffsetSec: 0
+  ticksPerQuarter: 960
+  tempos:
+  - tick: 0
+    bpm: 130.00013000013
+  - tick: 445440
+    bpm: 12
+  notes:
+  - tick: 1920
+    lane: 0
+    type: 1
+  - tick: 1920
+    lane: 5
+    type: 1
+  - tick: 1920
+    lane: 1
+    type: 1
+  - tick: 2880
+    lane: 6
+    type: 1
+  - tick: 2880
+    lane: 3
+    type: 1
+  - tick: 2880
+    lane: 7
+    type: 1
+  - tick: 2880
+    lane: 2
+    type: 1
+  - tick: 2880
+    lane: 6
+    type: 1
+  - tick: 3600
+    lane: 6
+    type: 1
+  - tick: 3600
+    lane: 2
+    type: 1
+  - tick: 3600
+    lane: 6
+    type: 1
+  - tick: 3600
+    lane: 3
+    type: 1
+  - tick: 3600
+    lane: 7
+    type: 1
+  - tick: 4320
+    lane: 2
+    type: 1
+  - tick: 4320
+    lane: 6
+    type: 1
+  - tick: 4320
+    lane: 3
+    type: 1
+  - tick: 4320
+    lane: 7
+    type: 1
+  - tick: 4320
+    lane: 6
+    type: 1
+  - tick: 4560
+    lane: 1
+    type: 0
+  - tick: 4800
+    lane: 6
+    type: 1
+  - tick: 4800
+    lane: 2
+    type: 1
+  - tick: 4800
+    lane: 1
+    type: 1
+  - tick: 5040
+    lane: 6
+    type: 1
+  - tick: 5040
+    lane: 2
+    type: 1
+  - tick: 5040
+    lane: 1
+    type: 1
+  - tick: 5280
+    lane: 6
+    type: 1
+  - tick: 5280
+    lane: 2
+    type: 1
+  - tick: 5280
+    lane: 1
+    type: 1
+  - tick: 5520
+    lane: 1
+    type: 1
+  - tick: 5520
+    lane: 6
+    type: 1
+  - tick: 5520
+    lane: 2
+    type: 1
+  - tick: 5760
+    lane: 6
+    type: 1
+  - tick: 5760
+    lane: 3
+    type: 1
+  - tick: 5760
+    lane: 7
+    type: 1
+  - tick: 5760
+    lane: 2
+    type: 1
+  - tick: 5760
+    lane: 6
+    type: 1
+  - tick: 6480
+    lane: 6
+    type: 1
+  - tick: 6480
+    lane: 2
+    type: 1
+  - tick: 6480
+    lane: 6
+    type: 1
+  - tick: 6480
+    lane: 3
+    type: 1
+  - tick: 6480
+    lane: 7
+    type: 1
+  - tick: 7200
+    lane: 6
+    type: 1
+  - tick: 7200
+    lane: 3
+    type: 1
+  - tick: 7200
+    lane: 7
+    type: 1
+  - tick: 7200
+    lane: 2
+    type: 1
+  - tick: 7200
+    lane: 6
+    type: 1
+  - tick: 7440
+    lane: 1
+    type: 0
+  - tick: 7680
+    lane: 6
+    type: 1
+  - tick: 7680
+    lane: 2
+    type: 1
+  - tick: 7680
+    lane: 1
+    type: 1
+  - tick: 7920
+    lane: 6
+    type: 1
+  - tick: 7920
+    lane: 2
+    type: 1
+  - tick: 7920
+    lane: 1
+    type: 1
+  - tick: 8160
+    lane: 2
+    type: 1
+  - tick: 8160
+    lane: 1
+    type: 1
+  - tick: 8160
+    lane: 6
+    type: 1
+  - tick: 8400
+    lane: 6
+    type: 1
+  - tick: 8400
+    lane: 2
+    type: 1
+  - tick: 8400
+    lane: 1
+    type: 1
+  - tick: 8640
+    lane: 6
+    type: 1
+  - tick: 8640
+    lane: 3
+    type: 1
+  - tick: 8640
+    lane: 2
+    type: 1
+  - tick: 8640
+    lane: 6
+    type: 1
+  - tick: 9360
+    lane: 6
+    type: 1
+  - tick: 9360
+    lane: 3
+    type: 1
+  - tick: 9360
+    lane: 2
+    type: 1
+  - tick: 9360
+    lane: 6
+    type: 1
+  - tick: 10080
+    lane: 6
+    type: 1
+  - tick: 10080
+    lane: 3
+    type: 1
+  - tick: 10080
+    lane: 2
+    type: 1
+  - tick: 10080
+    lane: 6
+    type: 1
+  - tick: 10320
+    lane: 1
+    type: 0
+  - tick: 10560
+    lane: 1
+    type: 1
+  - tick: 10560
+    lane: 2
+    type: 1
+  - tick: 10560
+    lane: 6
+    type: 1
+  - tick: 10800
+    lane: 6
+    type: 1
+  - tick: 10800
+    lane: 2
+    type: 1
+  - tick: 10800
+    lane: 1
+    type: 1
+  - tick: 11040
+    lane: 6
+    type: 1
+  - tick: 11040
+    lane: 2
+    type: 1
+  - tick: 11040
+    lane: 1
+    type: 1
+  - tick: 11280
+    lane: 1
+    type: 1
+  - tick: 11280
+    lane: 2
+    type: 1
+  - tick: 11280
+    lane: 6
+    type: 1
+  - tick: 11520
+    lane: 3
+    type: 1
+  - tick: 11520
+    lane: 0
+    type: 1
+  - tick: 11520
+    lane: 6
+    type: 1
+  - tick: 12240
+    lane: 3
+    type: 1
+  - tick: 12240
+    lane: 0
+    type: 1
+  - tick: 12240
+    lane: 6
+    type: 1
+  - tick: 12960
+    lane: 0
+    type: 1
+  - tick: 12960
+    lane: 6
+    type: 1
+  - tick: 12960
+    lane: 3
+    type: 1
+  - tick: 13440
+    lane: 3
+    type: 1
+  - tick: 13440
+    lane: 5
+    type: 1
+  - tick: 13440
+    lane: 6
+    type: 1
+  - tick: 13440
+    lane: 1
+    type: 1
+  - tick: 14400
+    lane: 6
+    type: 1
+  - tick: 14400
+    lane: 6
+    type: 1
+  - tick: 14400
+    lane: 2
+    type: 1
+  - tick: 14400
+    lane: 3
+    type: 1
+  - tick: 14400
+    lane: 6
+    type: 1
+  - tick: 14400
+    lane: 7
+    type: 1
+  - tick: 15120
+    lane: 6
+    type: 1
+  - tick: 15120
+    lane: 6
+    type: 1
+  - tick: 15120
+    lane: 3
+    type: 1
+  - tick: 15120
+    lane: 7
+    type: 1
+  - tick: 15120
+    lane: 2
+    type: 1
+  - tick: 15120
+    lane: 6
+    type: 1
+  - tick: 15840
+    lane: 6
+    type: 1
+  - tick: 15840
+    lane: 6
+    type: 1
+  - tick: 15840
+    lane: 2
+    type: 1
+  - tick: 15840
+    lane: 3
+    type: 1
+  - tick: 15840
+    lane: 7
+    type: 1
+  - tick: 15840
+    lane: 6
+    type: 1
+  - tick: 16320
+    lane: 6
+    type: 1
+  - tick: 16320
+    lane: 2
+    type: 1
+  - tick: 16320
+    lane: 1
+    type: 1
+  - tick: 16560
+    lane: 6
+    type: 1
+  - tick: 16560
+    lane: 2
+    type: 1
+  - tick: 16560
+    lane: 1
+    type: 1
+  - tick: 16800
+    lane: 1
+    type: 1
+  - tick: 16800
+    lane: 6
+    type: 1
+  - tick: 16800
+    lane: 2
+    type: 1
+  - tick: 17040
+    lane: 6
+    type: 1
+  - tick: 17040
+    lane: 2
+    type: 1
+  - tick: 17040
+    lane: 1
+    type: 1
+  - tick: 17280
+    lane: 2
+    type: 1
+  - tick: 17280
+    lane: 6
+    type: 1
+  - tick: 17280
+    lane: 7
+    type: 1
+  - tick: 17280
+    lane: 3
+    type: 1
+  - tick: 17280
+    lane: 6
+    type: 1
+  - tick: 18000
+    lane: 6
+    type: 1
+  - tick: 18000
+    lane: 3
+    type: 1
+  - tick: 18000
+    lane: 7
+    type: 1
+  - tick: 18000
+    lane: 2
+    type: 1
+  - tick: 18000
+    lane: 6
+    type: 1
+  - tick: 18720
+    lane: 6
+    type: 1
+  - tick: 18720
+    lane: 3
+    type: 1
+  - tick: 18720
+    lane: 7
+    type: 1
+  - tick: 18720
+    lane: 2
+    type: 1
+  - tick: 18720
+    lane: 6
+    type: 1
+  - tick: 18960
+    lane: 1
+    type: 0
+  - tick: 19200
+    lane: 2
+    type: 1
+  - tick: 19200
+    lane: 1
+    type: 1
+  - tick: 19200
+    lane: 6
+    type: 1
+  - tick: 19440
+    lane: 2
+    type: 1
+  - tick: 19440
+    lane: 1
+    type: 1
+  - tick: 19440
+    lane: 6
+    type: 1
+  - tick: 19680
+    lane: 6
+    type: 1
+  - tick: 19680
+    lane: 2
+    type: 1
+  - tick: 19680
+    lane: 1
+    type: 1
+  - tick: 19920
+    lane: 6
+    type: 1
+  - tick: 19920
+    lane: 2
+    type: 1
+  - tick: 19920
+    lane: 1
+    type: 1
+  - tick: 20160
+    lane: 6
+    type: 1
+  - tick: 20160
+    lane: 3
+    type: 1
+  - tick: 20160
+    lane: 2
+    type: 1
+  - tick: 20160
+    lane: 6
+    type: 1
+  - tick: 20880
+    lane: 6
+    type: 1
+  - tick: 20880
+    lane: 3
+    type: 1
+  - tick: 20880
+    lane: 2
+    type: 1
+  - tick: 20880
+    lane: 6
+    type: 1
+  - tick: 21600
+    lane: 6
+    type: 1
+  - tick: 21600
+    lane: 2
+    type: 1
+  - tick: 21600
+    lane: 6
+    type: 1
+  - tick: 21600
+    lane: 3
+    type: 1
+  - tick: 21840
+    lane: 1
+    type: 0
+  - tick: 22080
+    lane: 6
+    type: 1
+  - tick: 22080
+    lane: 2
+    type: 1
+  - tick: 22080
+    lane: 1
+    type: 1
+  - tick: 22320
+    lane: 6
+    type: 1
+  - tick: 22320
+    lane: 2
+    type: 1
+  - tick: 22320
+    lane: 1
+    type: 1
+  - tick: 22560
+    lane: 6
+    type: 1
+  - tick: 22560
+    lane: 2
+    type: 1
+  - tick: 22560
+    lane: 1
+    type: 1
+  - tick: 22800
+    lane: 6
+    type: 1
+  - tick: 22800
+    lane: 2
+    type: 1
+  - tick: 22800
+    lane: 1
+    type: 1
+  - tick: 23040
+    lane: 0
+    type: 1
+  - tick: 23040
+    lane: 6
+    type: 1
+  - tick: 23040
+    lane: 3
+    type: 1
+  - tick: 23760
+    lane: 6
+    type: 1
+  - tick: 23760
+    lane: 0
+    type: 1
+  - tick: 23760
+    lane: 3
+    type: 1
+  - tick: 24480
+    lane: 3
+    type: 1
+  - tick: 24480
+    lane: 0
+    type: 1
+  - tick: 24480
+    lane: 6
+    type: 1
+  - tick: 24960
+    lane: 3
+    type: 1
+  - tick: 24960
+    lane: 5
+    type: 1
+  - tick: 24960
+    lane: 6
+    type: 1
+  - tick: 25920
+    lane: 2
+    type: 1
+  - tick: 25920
+    lane: 6
+    type: 1
+  - tick: 25920
+    lane: 7
+    type: 1
+  - tick: 26640
+    lane: 7
+    type: 1
+  - tick: 26640
+    lane: 2
+    type: 1
+  - tick: 26880
+    lane: 2
+    type: 1
+  - tick: 27360
+    lane: 7
+    type: 1
+  - tick: 27360
+    lane: 2
+    type: 1
+  - tick: 27840
+    lane: 2
+    type: 1
+  - tick: 27840
+    lane: 1
+    type: 1
+  - tick: 28320
+    lane: 2
+    type: 1
+  - tick: 28800
+    lane: 2
+    type: 1
+  - tick: 28800
+    lane: 7
+    type: 1
+  - tick: 28800
+    lane: 2
+    type: 1
+  - tick: 29280
+    lane: 2
+    type: 1
+  - tick: 29520
+    lane: 7
+    type: 1
+  - tick: 29520
+    lane: 2
+    type: 1
+  - tick: 29760
+    lane: 2
+    type: 1
+  - tick: 30240
+    lane: 7
+    type: 1
+  - tick: 30240
+    lane: 2
+    type: 1
+  - tick: 30240
+    lane: 2
+    type: 1
+  - tick: 30720
+    lane: 2
+    type: 1
+  - tick: 30720
+    lane: 1
+    type: 1
+  - tick: 31200
+    lane: 2
+    type: 1
+  - tick: 31680
+    lane: 2
+    type: 1
+  - tick: 31680
+    lane: 2
+    type: 1
+  - tick: 32160
+    lane: 2
+    type: 1
+  - tick: 32400
+    lane: 2
+    type: 1
+  - tick: 32640
+    lane: 2
+    type: 1
+  - tick: 33120
+    lane: 2
+    type: 1
+  - tick: 33120
+    lane: 2
+    type: 1
+  - tick: 33600
+    lane: 2
+    type: 1
+  - tick: 33600
+    lane: 1
+    type: 1
+  - tick: 34080
+    lane: 2
+    type: 1
+  - tick: 34560
+    lane: 3
+    type: 1
+  - tick: 34560
+    lane: 0
+    type: 1
+  - tick: 34560
+    lane: 2
+    type: 1
+  - tick: 35040
+    lane: 2
+    type: 1
+  - tick: 35280
+    lane: 0
+    type: 1
+  - tick: 35280
+    lane: 3
+    type: 1
+  - tick: 35520
+    lane: 2
+    type: 1
+  - tick: 36000
+    lane: 3
+    type: 1
+  - tick: 36000
+    lane: 0
+    type: 1
+  - tick: 36000
+    lane: 2
+    type: 1
+  - tick: 36480
+    lane: 1
+    type: 1
+  - tick: 36720
+    lane: 1
+    type: 1
+  - tick: 36960
+    lane: 2
+    type: 1
+  - tick: 37440
+    lane: 6
+    type: 1
+  - tick: 37440
+    lane: 2
+    type: 1
+  - tick: 37440
+    lane: 7
+    type: 1
+  - tick: 38160
+    lane: 7
+    type: 1
+  - tick: 38160
+    lane: 2
+    type: 1
+  - tick: 38400
+    lane: 2
+    type: 1
+  - tick: 38880
+    lane: 7
+    type: 1
+  - tick: 38880
+    lane: 2
+    type: 1
+  - tick: 39360
+    lane: 2
+    type: 1
+  - tick: 39360
+    lane: 1
+    type: 1
+  - tick: 39840
+    lane: 2
+    type: 1
+  - tick: 40320
+    lane: 7
+    type: 1
+  - tick: 40320
+    lane: 2
+    type: 1
+  - tick: 40320
+    lane: 2
+    type: 1
+  - tick: 40800
+    lane: 2
+    type: 1
+  - tick: 41040
+    lane: 7
+    type: 1
+  - tick: 41040
+    lane: 2
+    type: 1
+  - tick: 41280
+    lane: 2
+    type: 1
+  - tick: 41760
+    lane: 2
+    type: 1
+  - tick: 41760
+    lane: 2
+    type: 1
+  - tick: 41760
+    lane: 7
+    type: 1
+  - tick: 42240
+    lane: 2
+    type: 1
+  - tick: 42240
+    lane: 1
+    type: 1
+  - tick: 42720
+    lane: 2
+    type: 1
+  - tick: 43200
+    lane: 2
+    type: 1
+  - tick: 43200
+    lane: 2
+    type: 1
+  - tick: 43680
+    lane: 2
+    type: 1
+  - tick: 43920
+    lane: 2
+    type: 1
+  - tick: 44160
+    lane: 2
+    type: 1
+  - tick: 44640
+    lane: 2
+    type: 1
+  - tick: 44640
+    lane: 2
+    type: 1
+  - tick: 45120
+    lane: 2
+    type: 1
+  - tick: 45120
+    lane: 1
+    type: 1
+  - tick: 45600
+    lane: 2
+    type: 1
+  - tick: 46080
+    lane: 3
+    type: 1
+  - tick: 46080
+    lane: 0
+    type: 1
+  - tick: 46080
+    lane: 2
+    type: 1
+  - tick: 46560
+    lane: 2
+    type: 1
+  - tick: 46800
+    lane: 0
+    type: 1
+  - tick: 46800
+    lane: 3
+    type: 1
+  - tick: 47040
+    lane: 2
+    type: 1
+  - tick: 47520
+    lane: 3
+    type: 1
+  - tick: 47520
+    lane: 0
+    type: 1
+  - tick: 47520
+    lane: 2
+    type: 1
+  - tick: 48000
+    lane: 0
+    type: 1
+  - tick: 48000
+    lane: 5
+    type: 1
+  - tick: 48000
+    lane: 1
+    type: 1
+  - tick: 48960
+    lane: 6
+    type: 1
+  - tick: 48960
+    lane: 3
+    type: 1
+  - tick: 48960
+    lane: 7
+    type: 1
+  - tick: 48960
+    lane: 2
+    type: 1
+  - tick: 48960
+    lane: 6
+    type: 1
+  - tick: 49680
+    lane: 7
+    type: 1
+  - tick: 49680
+    lane: 2
+    type: 1
+  - tick: 49680
+    lane: 6
+    type: 1
+  - tick: 49680
+    lane: 3
+    type: 1
+  - tick: 49680
+    lane: 6
+    type: 1
+  - tick: 50400
+    lane: 6
+    type: 1
+  - tick: 50400
+    lane: 2
+    type: 1
+  - tick: 50400
+    lane: 3
+    type: 1
+  - tick: 50400
+    lane: 7
+    type: 1
+  - tick: 50400
+    lane: 6
+    type: 1
+  - tick: 50880
+    lane: 6
+    type: 1
+  - tick: 50880
+    lane: 2
+    type: 1
+  - tick: 50880
+    lane: 1
+    type: 1
+  - tick: 51120
+    lane: 6
+    type: 1
+  - tick: 51120
+    lane: 2
+    type: 1
+  - tick: 51120
+    lane: 1
+    type: 1
+  - tick: 51360
+    lane: 6
+    type: 1
+  - tick: 51360
+    lane: 2
+    type: 1
+  - tick: 51360
+    lane: 1
+    type: 1
+  - tick: 51600
+    lane: 6
+    type: 1
+  - tick: 51600
+    lane: 2
+    type: 1
+  - tick: 51600
+    lane: 1
+    type: 1
+  - tick: 51840
+    lane: 2
+    type: 1
+  - tick: 51840
+    lane: 7
+    type: 1
+  - tick: 51840
+    lane: 6
+    type: 1
+  - tick: 51840
+    lane: 6
+    type: 1
+  - tick: 51840
+    lane: 3
+    type: 1
+  - tick: 52560
+    lane: 6
+    type: 1
+  - tick: 52560
+    lane: 3
+    type: 1
+  - tick: 52560
+    lane: 7
+    type: 1
+  - tick: 52560
+    lane: 2
+    type: 1
+  - tick: 52560
+    lane: 6
+    type: 1
+  - tick: 53280
+    lane: 6
+    type: 1
+  - tick: 53280
+    lane: 2
+    type: 1
+  - tick: 53280
+    lane: 7
+    type: 1
+  - tick: 53280
+    lane: 6
+    type: 1
+  - tick: 53280
+    lane: 3
+    type: 1
+  - tick: 53520
+    lane: 1
+    type: 0
+  - tick: 53760
+    lane: 6
+    type: 1
+  - tick: 53760
+    lane: 2
+    type: 1
+  - tick: 53760
+    lane: 1
+    type: 1
+  - tick: 54000
+    lane: 1
+    type: 1
+  - tick: 54000
+    lane: 6
+    type: 1
+  - tick: 54000
+    lane: 2
+    type: 1
+  - tick: 54240
+    lane: 1
+    type: 1
+  - tick: 54240
+    lane: 2
+    type: 1
+  - tick: 54240
+    lane: 6
+    type: 1
+  - tick: 54480
+    lane: 6
+    type: 1
+  - tick: 54480
+    lane: 2
+    type: 1
+  - tick: 54480
+    lane: 1
+    type: 1
+  - tick: 54720
+    lane: 6
+    type: 1
+  - tick: 54720
+    lane: 3
+    type: 1
+  - tick: 54720
+    lane: 2
+    type: 1
+  - tick: 54720
+    lane: 6
+    type: 1
+  - tick: 55440
+    lane: 6
+    type: 1
+  - tick: 55440
+    lane: 2
+    type: 1
+  - tick: 55440
+    lane: 6
+    type: 1
+  - tick: 55440
+    lane: 3
+    type: 1
+  - tick: 56160
+    lane: 6
+    type: 1
+  - tick: 56160
+    lane: 6
+    type: 1
+  - tick: 56160
+    lane: 3
+    type: 1
+  - tick: 56160
+    lane: 2
+    type: 1
+  - tick: 56640
+    lane: 2
+    type: 1
+  - tick: 56640
+    lane: 1
+    type: 1
+  - tick: 56640
+    lane: 6
+    type: 1
+  - tick: 56880
+    lane: 6
+    type: 1
+  - tick: 56880
+    lane: 2
+    type: 1
+  - tick: 56880
+    lane: 1
+    type: 1
+  - tick: 57120
+    lane: 6
+    type: 1
+  - tick: 57120
+    lane: 2
+    type: 1
+  - tick: 57120
+    lane: 1
+    type: 1
+  - tick: 57360
+    lane: 1
+    type: 1
+  - tick: 57360
+    lane: 2
+    type: 1
+  - tick: 57360
+    lane: 6
+    type: 1
+  - tick: 57600
+    lane: 3
+    type: 1
+  - tick: 57600
+    lane: 0
+    type: 1
+  - tick: 57600
+    lane: 6
+    type: 1
+  - tick: 58320
+    lane: 3
+    type: 1
+  - tick: 58320
+    lane: 0
+    type: 1
+  - tick: 58320
+    lane: 6
+    type: 1
+  - tick: 59040
+    lane: 3
+    type: 1
+  - tick: 59040
+    lane: 0
+    type: 1
+  - tick: 59520
+    lane: 1
+    type: 1
+  - tick: 59520
+    lane: 6
+    type: 1
+  - tick: 59520
+    lane: 3
+    type: 1
+  - tick: 59520
+    lane: 5
+    type: 1
+  - tick: 60480
+    lane: 7
+    type: 1
+  - tick: 60480
+    lane: 2
+    type: 1
+  - tick: 60480
+    lane: 6
+    type: 1
+  - tick: 61200
+    lane: 7
+    type: 1
+  - tick: 61200
+    lane: 2
+    type: 1
+  - tick: 61440
+    lane: 2
+    type: 1
+  - tick: 61440
+    lane: 1
+    type: 1
+  - tick: 61920
+    lane: 2
+    type: 1
+  - tick: 61920
+    lane: 7
+    type: 1
+  - tick: 61920
+    lane: 2
+    type: 1
+  - tick: 62400
+    lane: 2
+    type: 1
+  - tick: 62880
+    lane: 2
+    type: 1
+  - tick: 63360
+    lane: 2
+    type: 1
+  - tick: 63360
+    lane: 7
+    type: 1
+  - tick: 63360
+    lane: 2
+    type: 1
+  - tick: 63360
+    lane: 1
+    type: 1
+  - tick: 63840
+    lane: 2
+    type: 1
+  - tick: 64080
+    lane: 7
+    type: 1
+  - tick: 64080
+    lane: 2
+    type: 1
+  - tick: 64320
+    lane: 2
+    type: 1
+  - tick: 64800
+    lane: 7
+    type: 1
+  - tick: 64800
+    lane: 2
+    type: 1
+  - tick: 64800
+    lane: 2
+    type: 1
+  - tick: 65280
+    lane: 2
+    type: 1
+  - tick: 65280
+    lane: 1
+    type: 1
+  - tick: 65760
+    lane: 2
+    type: 1
+  - tick: 66240
+    lane: 2
+    type: 1
+  - tick: 66240
+    lane: 2
+    type: 1
+  - tick: 66720
+    lane: 2
+    type: 1
+  - tick: 66960
+    lane: 2
+    type: 1
+  - tick: 67200
+    lane: 2
+    type: 1
+  - tick: 67200
+    lane: 1
+    type: 1
+  - tick: 67680
+    lane: 2
+    type: 1
+  - tick: 67680
+    lane: 2
+    type: 1
+  - tick: 68160
+    lane: 2
+    type: 1
+  - tick: 68640
+    lane: 2
+    type: 1
+  - tick: 69120
+    lane: 3
+    type: 1
+  - tick: 69120
+    lane: 0
+    type: 1
+  - tick: 69120
+    lane: 2
+    type: 1
+  - tick: 69120
+    lane: 1
+    type: 1
+  - tick: 69600
+    lane: 2
+    type: 1
+  - tick: 69840
+    lane: 3
+    type: 1
+  - tick: 69840
+    lane: 0
+    type: 1
+  - tick: 70080
+    lane: 2
+    type: 1
+  - tick: 70560
+    lane: 3
+    type: 1
+  - tick: 70560
+    lane: 0
+    type: 1
+  - tick: 70560
+    lane: 2
+    type: 1
+  - tick: 71040
+    lane: 0
+    type: 1
+  - tick: 71040
+    lane: 5
+    type: 1
+  - tick: 71040
+    lane: 1
+    type: 1
+  - tick: 72000
+    lane: 6
+    type: 1
+  - tick: 72000
+    lane: 7
+    type: 1
+  - tick: 72000
+    lane: 2
+    type: 1
+  - tick: 72720
+    lane: 7
+    type: 1
+  - tick: 72720
+    lane: 2
+    type: 1
+  - tick: 72960
+    lane: 2
+    type: 1
+  - tick: 72960
+    lane: 1
+    type: 1
+  - tick: 73440
+    lane: 7
+    type: 1
+  - tick: 73440
+    lane: 2
+    type: 1
+  - tick: 73440
+    lane: 2
+    type: 1
+  - tick: 73920
+    lane: 2
+    type: 1
+  - tick: 74400
+    lane: 2
+    type: 1
+  - tick: 74880
+    lane: 1
+    type: 1
+  - tick: 74880
+    lane: 7
+    type: 1
+  - tick: 74880
+    lane: 2
+    type: 1
+  - tick: 74880
+    lane: 2
+    type: 1
+  - tick: 75360
+    lane: 2
+    type: 1
+  - tick: 75600
+    lane: 2
+    type: 1
+  - tick: 75600
+    lane: 7
+    type: 1
+  - tick: 75840
+    lane: 2
+    type: 1
+  - tick: 76320
+    lane: 2
+    type: 1
+  - tick: 76320
+    lane: 7
+    type: 1
+  - tick: 76320
+    lane: 2
+    type: 1
+  - tick: 76800
+    lane: 2
+    type: 1
+  - tick: 76800
+    lane: 1
+    type: 1
+  - tick: 77280
+    lane: 2
+    type: 1
+  - tick: 77760
+    lane: 2
+    type: 1
+  - tick: 77760
+    lane: 2
+    type: 1
+  - tick: 78240
+    lane: 2
+    type: 1
+  - tick: 78480
+    lane: 2
+    type: 1
+  - tick: 78720
+    lane: 2
+    type: 1
+  - tick: 78720
+    lane: 1
+    type: 1
+  - tick: 79200
+    lane: 2
+    type: 1
+  - tick: 79200
+    lane: 2
+    type: 1
+  - tick: 79680
+    lane: 2
+    type: 1
+  - tick: 80160
+    lane: 2
+    type: 1
+  - tick: 80640
+    lane: 1
+    type: 1
+  - tick: 80640
+    lane: 2
+    type: 1
+  - tick: 80640
+    lane: 3
+    type: 1
+  - tick: 80640
+    lane: 0
+    type: 1
+  - tick: 81120
+    lane: 2
+    type: 1
+  - tick: 81360
+    lane: 3
+    type: 1
+  - tick: 81360
+    lane: 0
+    type: 1
+  - tick: 81600
+    lane: 2
+    type: 1
+  - tick: 82080
+    lane: 2
+    type: 1
+  - tick: 82080
+    lane: 3
+    type: 1
+  - tick: 82080
+    lane: 0
+    type: 1
+  - tick: 82560
+    lane: 0
+    type: 1
+  - tick: 82560
+    lane: 5
+    type: 1
+  - tick: 82560
+    lane: 1
+    type: 1
+  - tick: 83520
+    lane: 2
+    type: 1
+  - tick: 83520
+    lane: 7
+    type: 1
+  - tick: 83520
+    lane: 6
+    type: 1
+  - tick: 83520
+    lane: 7
+    type: 1
+  - tick: 83520
+    lane: 2
+    type: 1
+  - tick: 89280
+    lane: 1
+    type: 1
+  - tick: 89520
+    lane: 1
+    type: 1
+  - tick: 90240
+    lane: 1
+    type: 1
+  - tick: 90480
+    lane: 1
+    type: 1
+  - tick: 90720
+    lane: 1
+    type: 1
+  - tick: 90960
+    lane: 1
+    type: 1
+  - tick: 91200
+    lane: 7
+    type: 1
+  - tick: 91200
+    lane: 2
+    type: 1
+  - tick: 91200
+    lane: 6
+    type: 1
+  - tick: 91680
+    lane: 7
+    type: 1
+  - tick: 91680
+    lane: 2
+    type: 1
+  - tick: 91680
+    lane: 2
+    type: 1
+  - tick: 92160
+    lane: 7
+    type: 1
+  - tick: 92160
+    lane: 2
+    type: 1
+  - tick: 92160
+    lane: 2
+    type: 1
+  - tick: 92160
+    lane: 1
+    type: 1
+  - tick: 92640
+    lane: 7
+    type: 1
+  - tick: 92640
+    lane: 2
+    type: 1
+  - tick: 92640
+    lane: 2
+    type: 1
+  - tick: 93120
+    lane: 2
+    type: 1
+  - tick: 93120
+    lane: 7
+    type: 1
+  - tick: 93120
+    lane: 2
+    type: 1
+  - tick: 93600
+    lane: 7
+    type: 1
+  - tick: 93600
+    lane: 2
+    type: 1
+  - tick: 93600
+    lane: 2
+    type: 1
+  - tick: 94080
+    lane: 7
+    type: 1
+  - tick: 94080
+    lane: 2
+    type: 1
+  - tick: 94080
+    lane: 2
+    type: 1
+  - tick: 94080
+    lane: 1
+    type: 1
+  - tick: 94560
+    lane: 7
+    type: 1
+  - tick: 94560
+    lane: 2
+    type: 1
+  - tick: 94560
+    lane: 2
+    type: 1
+  - tick: 95040
+    lane: 2
+    type: 1
+  - tick: 95040
+    lane: 7
+    type: 1
+  - tick: 95040
+    lane: 2
+    type: 1
+  - tick: 95520
+    lane: 2
+    type: 1
+  - tick: 95520
+    lane: 2
+    type: 1
+  - tick: 95520
+    lane: 7
+    type: 1
+  - tick: 96000
+    lane: 1
+    type: 1
+  - tick: 96000
+    lane: 2
+    type: 1
+  - tick: 96000
+    lane: 7
+    type: 1
+  - tick: 96000
+    lane: 2
+    type: 1
+  - tick: 96480
+    lane: 7
+    type: 1
+  - tick: 96480
+    lane: 2
+    type: 1
+  - tick: 96480
+    lane: 2
+    type: 1
+  - tick: 96960
+    lane: 7
+    type: 1
+  - tick: 96960
+    lane: 2
+    type: 1
+  - tick: 96960
+    lane: 2
+    type: 1
+  - tick: 97440
+    lane: 7
+    type: 1
+  - tick: 97440
+    lane: 2
+    type: 1
+  - tick: 97440
+    lane: 2
+    type: 1
+  - tick: 97920
+    lane: 7
+    type: 1
+  - tick: 97920
+    lane: 2
+    type: 1
+  - tick: 97920
+    lane: 2
+    type: 1
+  - tick: 97920
+    lane: 1
+    type: 1
+  - tick: 98400
+    lane: 2
+    type: 1
+  - tick: 98400
+    lane: 2
+    type: 1
+  - tick: 98400
+    lane: 7
+    type: 1
+  - tick: 98880
+    lane: 3
+    type: 1
+  - tick: 98880
+    lane: 0
+    type: 1
+  - tick: 98880
+    lane: 2
+    type: 1
+  - tick: 99360
+    lane: 3
+    type: 1
+  - tick: 99360
+    lane: 0
+    type: 1
+  - tick: 99360
+    lane: 2
+    type: 1
+  - tick: 99840
+    lane: 3
+    type: 1
+  - tick: 99840
+    lane: 0
+    type: 1
+  - tick: 99840
+    lane: 2
+    type: 1
+  - tick: 99840
+    lane: 1
+    type: 1
+  - tick: 100320
+    lane: 3
+    type: 1
+  - tick: 100320
+    lane: 0
+    type: 1
+  - tick: 100320
+    lane: 2
+    type: 1
+  - tick: 100800
+    lane: 2
+    type: 1
+  - tick: 100800
+    lane: 0
+    type: 1
+  - tick: 100800
+    lane: 3
+    type: 1
+  - tick: 101280
+    lane: 3
+    type: 1
+  - tick: 101280
+    lane: 0
+    type: 1
+  - tick: 101280
+    lane: 2
+    type: 1
+  - tick: 101760
+    lane: 3
+    type: 1
+  - tick: 101760
+    lane: 0
+    type: 1
+  - tick: 101760
+    lane: 2
+    type: 1
+  - tick: 101760
+    lane: 1
+    type: 1
+  - tick: 102240
+    lane: 3
+    type: 1
+  - tick: 102240
+    lane: 0
+    type: 1
+  - tick: 102240
+    lane: 2
+    type: 1
+  - tick: 102720
+    lane: 2
+    type: 1
+  - tick: 102720
+    lane: 2
+    type: 1
+  - tick: 103200
+    lane: 2
+    type: 1
+  - tick: 103200
+    lane: 2
+    type: 1
+  - tick: 103680
+    lane: 1
+    type: 1
+  - tick: 103680
+    lane: 2
+    type: 1
+  - tick: 103680
+    lane: 2
+    type: 1
+  - tick: 104160
+    lane: 2
+    type: 1
+  - tick: 104160
+    lane: 2
+    type: 1
+  - tick: 104640
+    lane: 2
+    type: 1
+  - tick: 104640
+    lane: 2
+    type: 1
+  - tick: 105120
+    lane: 2
+    type: 1
+  - tick: 105120
+    lane: 0
+    type: 1
+  - tick: 105120
+    lane: 2
+    type: 1
+  - tick: 105600
+    lane: 2
+    type: 1
+  - tick: 105600
+    lane: 0
+    type: 1
+  - tick: 105600
+    lane: 5
+    type: 1
+  - tick: 105600
+    lane: 1
+    type: 1
+  - tick: 106080
+    lane: 2
+    type: 1
+  - tick: 106080
+    lane: 0
+    type: 1
+  - tick: 106560
+    lane: 2
+    type: 1
+  - tick: 106560
+    lane: 7
+    type: 1
+  - tick: 106560
+    lane: 6
+    type: 1
+  - tick: 107040
+    lane: 2
+    type: 1
+  - tick: 107040
+    lane: 7
+    type: 1
+  - tick: 107520
+    lane: 2
+    type: 1
+  - tick: 107520
+    lane: 1
+    type: 1
+  - tick: 107520
+    lane: 7
+    type: 1
+  - tick: 107520
+    lane: 2
+    type: 1
+  - tick: 108000
+    lane: 2
+    type: 1
+  - tick: 108000
+    lane: 7
+    type: 1
+  - tick: 108000
+    lane: 2
+    type: 1
+  - tick: 108480
+    lane: 7
+    type: 1
+  - tick: 108480
+    lane: 2
+    type: 1
+  - tick: 108480
+    lane: 2
+    type: 1
+  - tick: 108960
+    lane: 7
+    type: 1
+  - tick: 108960
+    lane: 2
+    type: 1
+  - tick: 108960
+    lane: 2
+    type: 1
+  - tick: 109440
+    lane: 1
+    type: 1
+  - tick: 109440
+    lane: 2
+    type: 1
+  - tick: 109440
+    lane: 2
+    type: 1
+  - tick: 109440
+    lane: 7
+    type: 1
+  - tick: 109920
+    lane: 7
+    type: 1
+  - tick: 109920
+    lane: 2
+    type: 1
+  - tick: 109920
+    lane: 2
+    type: 1
+  - tick: 110400
+    lane: 7
+    type: 1
+  - tick: 110400
+    lane: 2
+    type: 1
+  - tick: 110400
+    lane: 2
+    type: 1
+  - tick: 110880
+    lane: 2
+    type: 1
+  - tick: 110880
+    lane: 2
+    type: 1
+  - tick: 110880
+    lane: 7
+    type: 1
+  - tick: 111360
+    lane: 7
+    type: 1
+  - tick: 111360
+    lane: 2
+    type: 1
+  - tick: 111360
+    lane: 2
+    type: 1
+  - tick: 111360
+    lane: 1
+    type: 1
+  - tick: 111840
+    lane: 7
+    type: 1
+  - tick: 111840
+    lane: 2
+    type: 1
+  - tick: 111840
+    lane: 2
+    type: 1
+  - tick: 112320
+    lane: 2
+    type: 1
+  - tick: 112320
+    lane: 2
+    type: 1
+  - tick: 112320
+    lane: 7
+    type: 1
+  - tick: 112800
+    lane: 7
+    type: 1
+  - tick: 112800
+    lane: 2
+    type: 1
+  - tick: 112800
+    lane: 2
+    type: 1
+  - tick: 113280
+    lane: 7
+    type: 1
+  - tick: 113280
+    lane: 2
+    type: 1
+  - tick: 113280
+    lane: 2
+    type: 1
+  - tick: 113280
+    lane: 1
+    type: 1
+  - tick: 113760
+    lane: 2
+    type: 1
+  - tick: 113760
+    lane: 7
+    type: 1
+  - tick: 113760
+    lane: 2
+    type: 1
+  - tick: 114240
+    lane: 2
+    type: 1
+  - tick: 114240
+    lane: 2
+    type: 1
+  - tick: 114720
+    lane: 2
+    type: 1
+  - tick: 114720
+    lane: 2
+    type: 1
+  - tick: 115200
+    lane: 2
+    type: 1
+  - tick: 115200
+    lane: 2
+    type: 1
+  - tick: 115200
+    lane: 1
+    type: 1
+  - tick: 115680
+    lane: 2
+    type: 1
+  - tick: 115680
+    lane: 2
+    type: 1
+  - tick: 116160
+    lane: 2
+    type: 1
+  - tick: 116160
+    lane: 2
+    type: 1
+  - tick: 116640
+    lane: 2
+    type: 1
+  - tick: 116640
+    lane: 2
+    type: 1
+  - tick: 117120
+    lane: 2
+    type: 1
+  - tick: 117120
+    lane: 2
+    type: 1
+  - tick: 117120
+    lane: 1
+    type: 1
+  - tick: 117600
+    lane: 2
+    type: 1
+  - tick: 117600
+    lane: 2
+    type: 1
+  - tick: 118080
+    lane: 2
+    type: 1
+  - tick: 118080
+    lane: 2
+    type: 1
+  - tick: 118560
+    lane: 2
+    type: 1
+  - tick: 118560
+    lane: 2
+    type: 1
+  - tick: 119040
+    lane: 2
+    type: 1
+  - tick: 119040
+    lane: 2
+    type: 1
+  - tick: 119040
+    lane: 1
+    type: 1
+  - tick: 119520
+    lane: 2
+    type: 1
+  - tick: 119520
+    lane: 2
+    type: 1
+  - tick: 120000
+    lane: 2
+    type: 1
+  - tick: 120000
+    lane: 2
+    type: 1
+  - tick: 120480
+    lane: 2
+    type: 1
+  - tick: 120480
+    lane: 0
+    type: 1
+  - tick: 120480
+    lane: 5
+    type: 1
+  - tick: 120480
+    lane: 1
+    type: 1
+  - tick: 120960
+    lane: 1
+    type: 1
+  - tick: 120960
+    lane: 5
+    type: 1
+  - tick: 120960
+    lane: 2
+    type: 1
+  - tick: 120960
+    lane: 0
+    type: 1
+  - tick: 121440
+    lane: 2
+    type: 1
+  - tick: 121920
+    lane: 3
+    type: 1
+  - tick: 121920
+    lane: 0
+    type: 1
+  - tick: 121920
+    lane: 6
+    type: 1
+  - tick: 122400
+    lane: 3
+    type: 1
+  - tick: 122400
+    lane: 0
+    type: 1
+  - tick: 122880
+    lane: 3
+    type: 1
+  - tick: 122880
+    lane: 0
+    type: 1
+  - tick: 122880
+    lane: 1
+    type: 1
+  - tick: 122880
+    lane: 6
+    type: 1
+  - tick: 123360
+    lane: 3
+    type: 1
+  - tick: 123360
+    lane: 0
+    type: 1
+  - tick: 123840
+    lane: 3
+    type: 1
+  - tick: 123840
+    lane: 0
+    type: 1
+  - tick: 123840
+    lane: 6
+    type: 1
+  - tick: 124320
+    lane: 0
+    type: 1
+  - tick: 124320
+    lane: 3
+    type: 1
+  - tick: 124800
+    lane: 3
+    type: 1
+  - tick: 124800
+    lane: 0
+    type: 1
+  - tick: 124800
+    lane: 1
+    type: 1
+  - tick: 124800
+    lane: 6
+    type: 1
+  - tick: 125280
+    lane: 3
+    type: 1
+  - tick: 125280
+    lane: 0
+    type: 1
+  - tick: 125760
+    lane: 6
+    type: 1
+  - tick: 125760
+    lane: 2
+    type: 1
+  - tick: 126240
+    lane: 2
+    type: 1
+  - tick: 126720
+    lane: 2
+    type: 1
+  - tick: 126720
+    lane: 1
+    type: 1
+  - tick: 126720
+    lane: 6
+    type: 1
+  - tick: 127200
+    lane: 2
+    type: 1
+  - tick: 127680
+    lane: 2
+    type: 1
+  - tick: 127680
+    lane: 6
+    type: 1
+  - tick: 128160
+    lane: 2
+    type: 1
+  - tick: 128640
+    lane: 6
+    type: 1
+  - tick: 128640
+    lane: 1
+    type: 1
+  - tick: 128640
+    lane: 2
+    type: 1
+  - tick: 129120
+    lane: 2
+    type: 1
+  - tick: 129600
+    lane: 3
+    type: 1
+  - tick: 129600
+    lane: 0
+    type: 1
+  - tick: 129600
+    lane: 6
+    type: 1
+  - tick: 129600
+    lane: 6
+    type: 1
+  - tick: 130080
+    lane: 3
+    type: 1
+  - tick: 130080
+    lane: 0
+    type: 1
+  - tick: 130560
+    lane: 3
+    type: 1
+  - tick: 130560
+    lane: 0
+    type: 1
+  - tick: 130560
+    lane: 1
+    type: 1
+  - tick: 130560
+    lane: 6
+    type: 1
+  - tick: 131040
+    lane: 3
+    type: 1
+  - tick: 131040
+    lane: 0
+    type: 1
+  - tick: 131520
+    lane: 0
+    type: 1
+  - tick: 131520
+    lane: 6
+    type: 1
+  - tick: 131520
+    lane: 3
+    type: 1
+  - tick: 132000
+    lane: 3
+    type: 1
+  - tick: 132000
+    lane: 0
+    type: 1
+  - tick: 132480
+    lane: 3
+    type: 1
+  - tick: 132480
+    lane: 0
+    type: 1
+  - tick: 132480
+    lane: 1
+    type: 1
+  - tick: 132480
+    lane: 6
+    type: 1
+  - tick: 132960
+    lane: 3
+    type: 1
+  - tick: 132960
+    lane: 0
+    type: 1
+  - tick: 133440
+    lane: 2
+    type: 1
+  - tick: 133440
+    lane: 6
+    type: 1
+  - tick: 133920
+    lane: 2
+    type: 1
+  - tick: 134400
+    lane: 1
+    type: 1
+  - tick: 134400
+    lane: 6
+    type: 1
+  - tick: 134400
+    lane: 2
+    type: 1
+  - tick: 134880
+    lane: 2
+    type: 1
+  - tick: 135360
+    lane: 6
+    type: 1
+  - tick: 135360
+    lane: 2
+    type: 1
+  - tick: 135840
+    lane: 0
+    type: 1
+  - tick: 135840
+    lane: 2
+    type: 1
+  - tick: 136320
+    lane: 2
+    type: 1
+  - tick: 136320
+    lane: 1
+    type: 1
+  - tick: 136320
+    lane: 6
+    type: 1
+  - tick: 136800
+    lane: 2
+    type: 1
+  - tick: 136800
+    lane: 0
+    type: 1
+  - tick: 137280
+    lane: 7
+    type: 1
+  - tick: 137280
+    lane: 2
+    type: 1
+  - tick: 137280
+    lane: 6
+    type: 1
+  - tick: 137280
+    lane: 6
+    type: 1
+  - tick: 137760
+    lane: 7
+    type: 1
+  - tick: 137760
+    lane: 2
+    type: 1
+  - tick: 138240
+    lane: 7
+    type: 1
+  - tick: 138240
+    lane: 2
+    type: 1
+  - tick: 138240
+    lane: 1
+    type: 1
+  - tick: 138240
+    lane: 6
+    type: 1
+  - tick: 138720
+    lane: 2
+    type: 1
+  - tick: 138720
+    lane: 7
+    type: 1
+  - tick: 139200
+    lane: 7
+    type: 1
+  - tick: 139200
+    lane: 2
+    type: 1
+  - tick: 139200
+    lane: 6
+    type: 1
+  - tick: 139680
+    lane: 7
+    type: 1
+  - tick: 139680
+    lane: 2
+    type: 1
+  - tick: 140160
+    lane: 1
+    type: 1
+  - tick: 140160
+    lane: 7
+    type: 1
+  - tick: 140160
+    lane: 2
+    type: 1
+  - tick: 140160
+    lane: 6
+    type: 1
+  - tick: 140640
+    lane: 7
+    type: 1
+  - tick: 140640
+    lane: 2
+    type: 1
+  - tick: 141120
+    lane: 7
+    type: 1
+  - tick: 141120
+    lane: 2
+    type: 1
+  - tick: 141120
+    lane: 6
+    type: 1
+  - tick: 141600
+    lane: 2
+    type: 1
+  - tick: 141600
+    lane: 7
+    type: 1
+  - tick: 142080
+    lane: 6
+    type: 1
+  - tick: 142080
+    lane: 1
+    type: 1
+  - tick: 142080
+    lane: 2
+    type: 1
+  - tick: 142080
+    lane: 7
+    type: 1
+  - tick: 142560
+    lane: 7
+    type: 1
+  - tick: 142560
+    lane: 2
+    type: 1
+  - tick: 143040
+    lane: 7
+    type: 1
+  - tick: 143040
+    lane: 2
+    type: 1
+  - tick: 143040
+    lane: 6
+    type: 1
+  - tick: 143520
+    lane: 7
+    type: 1
+  - tick: 143520
+    lane: 2
+    type: 1
+  - tick: 144000
+    lane: 6
+    type: 1
+  - tick: 144000
+    lane: 1
+    type: 1
+  - tick: 144000
+    lane: 7
+    type: 1
+  - tick: 144000
+    lane: 2
+    type: 1
+  - tick: 144480
+    lane: 7
+    type: 1
+  - tick: 144480
+    lane: 2
+    type: 1
+  - tick: 144960
+    lane: 2
+    type: 1
+  - tick: 144960
+    lane: 6
+    type: 1
+  - tick: 145440
+    lane: 2
+    type: 1
+  - tick: 145920
+    lane: 6
+    type: 1
+  - tick: 145920
+    lane: 2
+    type: 1
+  - tick: 145920
+    lane: 1
+    type: 1
+  - tick: 146400
+    lane: 2
+    type: 1
+  - tick: 146880
+    lane: 2
+    type: 1
+  - tick: 146880
+    lane: 6
+    type: 1
+  - tick: 147360
+    lane: 2
+    type: 1
+  - tick: 147840
+    lane: 2
+    type: 1
+  - tick: 147840
+    lane: 1
+    type: 1
+  - tick: 147840
+    lane: 6
+    type: 1
+  - tick: 148320
+    lane: 2
+    type: 1
+  - tick: 148800
+    lane: 2
+    type: 1
+  - tick: 148800
+    lane: 6
+    type: 1
+  - tick: 149280
+    lane: 2
+    type: 1
+  - tick: 149760
+    lane: 6
+    type: 1
+  - tick: 149760
+    lane: 2
+    type: 1
+  - tick: 149760
+    lane: 1
+    type: 1
+  - tick: 150240
+    lane: 2
+    type: 1
+  - tick: 150720
+    lane: 5
+    type: 1
+  - tick: 150720
+    lane: 0
+    type: 1
+  - tick: 150720
+    lane: 2
+    type: 1
+  - tick: 150960
+    lane: 1
+    type: 0
+  - tick: 151200
+    lane: 2
+    type: 1
+  - tick: 151200
+    lane: 1
+    type: 0
+  - tick: 151440
+    lane: 1
+    type: 0
+  - tick: 151680
+    lane: 2
+    type: 1
+  - tick: 151680
+    lane: 1
+    type: 0
+  - tick: 151920
+    lane: 1
+    type: 0
+  - tick: 152160
+    lane: 1
+    type: 0
+  - tick: 152160
+    lane: 2
+    type: 1
+  - tick: 152400
+    lane: 1
+    type: 0
+  - tick: 152640
+    lane: 7
+    type: 1
+  - tick: 152640
+    lane: 2
+    type: 1
+  - tick: 152640
+    lane: 1
+    type: 1
+  - tick: 153360
+    lane: 7
+    type: 1
+  - tick: 153360
+    lane: 2
+    type: 1
+  - tick: 154080
+    lane: 2
+    type: 1
+  - tick: 154080
+    lane: 7
+    type: 1
+  - tick: 154560
+    lane: 2
+    type: 1
+  - tick: 154560
+    lane: 6
+    type: 1
+  - tick: 154800
+    lane: 6
+    type: 1
+  - tick: 154800
+    lane: 2
+    type: 1
+  - tick: 155040
+    lane: 6
+    type: 1
+  - tick: 155040
+    lane: 2
+    type: 1
+  - tick: 155280
+    lane: 6
+    type: 1
+  - tick: 155280
+    lane: 2
+    type: 1
+  - tick: 155520
+    lane: 7
+    type: 1
+  - tick: 155520
+    lane: 2
+    type: 1
+  - tick: 156240
+    lane: 2
+    type: 1
+  - tick: 156240
+    lane: 7
+    type: 1
+  - tick: 156960
+    lane: 7
+    type: 1
+  - tick: 156960
+    lane: 2
+    type: 1
+  - tick: 157440
+    lane: 6
+    type: 1
+  - tick: 157440
+    lane: 2
+    type: 1
+  - tick: 157680
+    lane: 6
+    type: 1
+  - tick: 157680
+    lane: 2
+    type: 1
+  - tick: 157920
+    lane: 2
+    type: 1
+  - tick: 157920
+    lane: 6
+    type: 1
+  - tick: 158160
+    lane: 6
+    type: 1
+  - tick: 158160
+    lane: 2
+    type: 1
+  - tick: 158400
+    lane: 2
+    type: 1
+  - tick: 159120
+    lane: 2
+    type: 1
+  - tick: 159840
+    lane: 2
+    type: 1
+  - tick: 160320
+    lane: 6
+    type: 1
+  - tick: 160320
+    lane: 2
+    type: 1
+  - tick: 160560
+    lane: 2
+    type: 1
+  - tick: 160560
+    lane: 6
+    type: 1
+  - tick: 160800
+    lane: 6
+    type: 1
+  - tick: 160800
+    lane: 2
+    type: 1
+  - tick: 161040
+    lane: 6
+    type: 1
+  - tick: 161040
+    lane: 2
+    type: 1
+  - tick: 161280
+    lane: 3
+    type: 1
+  - tick: 162000
+    lane: 3
+    type: 1
+  - tick: 162720
+    lane: 3
+    type: 1
+  - tick: 163200
+    lane: 0
+    type: 1
+  - tick: 163200
+    lane: 5
+    type: 1
+  - tick: 163200
+    lane: 5
+    type: 1
+  - tick: 163200
+    lane: 3
+    type: 1
+  - tick: 163200
+    lane: 5
+    type: 1
+  - tick: 164160
+    lane: 6
+    type: 1
+  - tick: 164160
+    lane: 3
+    type: 1
+  - tick: 164160
+    lane: 7
+    type: 1
+  - tick: 164160
+    lane: 2
+    type: 1
+  - tick: 164160
+    lane: 6
+    type: 1
+  - tick: 164160
+    lane: 6
+    type: 1
+  - tick: 164880
+    lane: 6
+    type: 1
+  - tick: 164880
+    lane: 3
+    type: 1
+  - tick: 164880
+    lane: 7
+    type: 1
+  - tick: 164880
+    lane: 2
+    type: 1
+  - tick: 164880
+    lane: 6
+    type: 1
+  - tick: 164880
+    lane: 6
+    type: 1
+  - tick: 165600
+    lane: 6
+    type: 1
+  - tick: 165600
+    lane: 6
+    type: 1
+  - tick: 165600
+    lane: 2
+    type: 1
+  - tick: 165600
+    lane: 7
+    type: 1
+  - tick: 165600
+    lane: 3
+    type: 1
+  - tick: 165600
+    lane: 6
+    type: 1
+  - tick: 166080
+    lane: 6
+    type: 1
+  - tick: 166080
+    lane: 2
+    type: 1
+  - tick: 166080
+    lane: 1
+    type: 1
+  - tick: 166320
+    lane: 2
+    type: 1
+  - tick: 166320
+    lane: 1
+    type: 1
+  - tick: 166320
+    lane: 6
+    type: 1
+  - tick: 166560
+    lane: 6
+    type: 1
+  - tick: 166560
+    lane: 2
+    type: 1
+  - tick: 166560
+    lane: 1
+    type: 1
+  - tick: 166800
+    lane: 6
+    type: 1
+  - tick: 166800
+    lane: 2
+    type: 1
+  - tick: 166800
+    lane: 1
+    type: 1
+  - tick: 167040
+    lane: 6
+    type: 1
+  - tick: 167040
+    lane: 2
+    type: 1
+  - tick: 167040
+    lane: 7
+    type: 1
+  - tick: 167040
+    lane: 3
+    type: 1
+  - tick: 167040
+    lane: 6
+    type: 1
+  - tick: 167760
+    lane: 6
+    type: 1
+  - tick: 167760
+    lane: 3
+    type: 1
+  - tick: 167760
+    lane: 7
+    type: 1
+  - tick: 167760
+    lane: 2
+    type: 1
+  - tick: 167760
+    lane: 6
+    type: 1
+  - tick: 168480
+    lane: 6
+    type: 1
+  - tick: 168480
+    lane: 2
+    type: 1
+  - tick: 168480
+    lane: 3
+    type: 1
+  - tick: 168480
+    lane: 6
+    type: 1
+  - tick: 168480
+    lane: 7
+    type: 1
+  - tick: 168720
+    lane: 1
+    type: 0
+  - tick: 168960
+    lane: 1
+    type: 1
+  - tick: 168960
+    lane: 6
+    type: 1
+  - tick: 168960
+    lane: 2
+    type: 1
+  - tick: 169200
+    lane: 1
+    type: 1
+  - tick: 169200
+    lane: 2
+    type: 1
+  - tick: 169200
+    lane: 6
+    type: 1
+  - tick: 169440
+    lane: 6
+    type: 1
+  - tick: 169440
+    lane: 2
+    type: 1
+  - tick: 169440
+    lane: 1
+    type: 1
+  - tick: 169680
+    lane: 6
+    type: 1
+  - tick: 169680
+    lane: 2
+    type: 1
+  - tick: 169680
+    lane: 1
+    type: 1
+  - tick: 169920
+    lane: 6
+    type: 1
+  - tick: 169920
+    lane: 3
+    type: 1
+  - tick: 169920
+    lane: 2
+    type: 1
+  - tick: 169920
+    lane: 6
+    type: 1
+  - tick: 170640
+    lane: 6
+    type: 1
+  - tick: 170640
+    lane: 3
+    type: 1
+  - tick: 170640
+    lane: 2
+    type: 1
+  - tick: 170640
+    lane: 6
+    type: 1
+  - tick: 171360
+    lane: 6
+    type: 1
+  - tick: 171360
+    lane: 2
+    type: 1
+  - tick: 171360
+    lane: 6
+    type: 1
+  - tick: 171360
+    lane: 3
+    type: 1
+  - tick: 171600
+    lane: 1
+    type: 0
+  - tick: 171840
+    lane: 6
+    type: 1
+  - tick: 171840
+    lane: 2
+    type: 1
+  - tick: 171840
+    lane: 1
+    type: 1
+  - tick: 172080
+    lane: 6
+    type: 1
+  - tick: 172080
+    lane: 2
+    type: 1
+  - tick: 172080
+    lane: 1
+    type: 1
+  - tick: 172320
+    lane: 6
+    type: 1
+  - tick: 172320
+    lane: 2
+    type: 1
+  - tick: 172320
+    lane: 1
+    type: 1
+  - tick: 172560
+    lane: 6
+    type: 1
+  - tick: 172560
+    lane: 2
+    type: 1
+  - tick: 172560
+    lane: 1
+    type: 1
+  - tick: 172800
+    lane: 0
+    type: 1
+  - tick: 172800
+    lane: 6
+    type: 1
+  - tick: 172800
+    lane: 3
+    type: 1
+  - tick: 173520
+    lane: 0
+    type: 1
+  - tick: 173520
+    lane: 6
+    type: 1
+  - tick: 173520
+    lane: 3
+    type: 1
+  - tick: 174240
+    lane: 3
+    type: 1
+  - tick: 174240
+    lane: 0
+    type: 1
+  - tick: 174240
+    lane: 6
+    type: 1
+  - tick: 174720
+    lane: 3
+    type: 1
+  - tick: 174720
+    lane: 5
+    type: 1
+  - tick: 174720
+    lane: 6
+    type: 1
+  - tick: 175680
+    lane: 6
+    type: 1
+  - tick: 175680
+    lane: 2
+    type: 1
+  - tick: 175680
+    lane: 7
+    type: 1
+  - tick: 176400
+    lane: 7
+    type: 1
+  - tick: 176400
+    lane: 2
+    type: 1
+  - tick: 176640
+    lane: 2
+    type: 1
+  - tick: 176640
+    lane: 1
+    type: 1
+  - tick: 177120
+    lane: 7
+    type: 1
+  - tick: 177120
+    lane: 2
+    type: 1
+  - tick: 177120
+    lane: 2
+    type: 1
+  - tick: 177600
+    lane: 2
+    type: 1
+  - tick: 178080
+    lane: 2
+    type: 1
+  - tick: 178560
+    lane: 7
+    type: 1
+  - tick: 178560
+    lane: 2
+    type: 1
+  - tick: 178560
+    lane: 2
+    type: 1
+  - tick: 178560
+    lane: 1
+    type: 1
+  - tick: 179040
+    lane: 2
+    type: 1
+  - tick: 179280
+    lane: 7
+    type: 1
+  - tick: 179280
+    lane: 2
+    type: 1
+  - tick: 179520
+    lane: 2
+    type: 1
+  - tick: 180000
+    lane: 2
+    type: 1
+  - tick: 180000
+    lane: 2
+    type: 1
+  - tick: 180000
+    lane: 7
+    type: 1
+  - tick: 180480
+    lane: 2
+    type: 1
+  - tick: 180480
+    lane: 1
+    type: 1
+  - tick: 180960
+    lane: 2
+    type: 1
+  - tick: 181440
+    lane: 2
+    type: 1
+  - tick: 181440
+    lane: 2
+    type: 1
+  - tick: 181920
+    lane: 2
+    type: 1
+  - tick: 182160
+    lane: 2
+    type: 1
+  - tick: 182400
+    lane: 1
+    type: 1
+  - tick: 182400
+    lane: 2
+    type: 1
+  - tick: 182880
+    lane: 2
+    type: 1
+  - tick: 182880
+    lane: 2
+    type: 1
+  - tick: 183360
+    lane: 2
+    type: 1
+  - tick: 183840
+    lane: 2
+    type: 1
+  - tick: 184320
+    lane: 3
+    type: 1
+  - tick: 184320
+    lane: 0
+    type: 1
+  - tick: 184320
+    lane: 2
+    type: 1
+  - tick: 184320
+    lane: 1
+    type: 1
+  - tick: 184800
+    lane: 2
+    type: 1
+  - tick: 185040
+    lane: 3
+    type: 1
+  - tick: 185040
+    lane: 0
+    type: 1
+  - tick: 185280
+    lane: 2
+    type: 1
+  - tick: 185760
+    lane: 3
+    type: 1
+  - tick: 185760
+    lane: 0
+    type: 1
+  - tick: 185760
+    lane: 2
+    type: 1
+  - tick: 186240
+    lane: 2
+    type: 1
+  - tick: 186240
+    lane: 1
+    type: 1
+  - tick: 186240
+    lane: 1
+    type: 1
+  - tick: 187200
+    lane: 7
+    type: 1
+  - tick: 187200
+    lane: 2
+    type: 1
+  - tick: 187200
+    lane: 6
+    type: 1
+  - tick: 187920
+    lane: 7
+    type: 1
+  - tick: 187920
+    lane: 2
+    type: 1
+  - tick: 188160
+    lane: 2
+    type: 1
+  - tick: 188160
+    lane: 1
+    type: 1
+  - tick: 188640
+    lane: 2
+    type: 1
+  - tick: 188640
+    lane: 7
+    type: 1
+  - tick: 188640
+    lane: 2
+    type: 1
+  - tick: 189120
+    lane: 2
+    type: 1
+  - tick: 189600
+    lane: 2
+    type: 1
+  - tick: 190080
+    lane: 2
+    type: 1
+  - tick: 190080
+    lane: 7
+    type: 1
+  - tick: 190080
+    lane: 2
+    type: 1
+  - tick: 190080
+    lane: 1
+    type: 1
+  - tick: 190560
+    lane: 2
+    type: 1
+  - tick: 190800
+    lane: 2
+    type: 1
+  - tick: 190800
+    lane: 7
+    type: 1
+  - tick: 191040
+    lane: 2
+    type: 1
+  - tick: 191520
+    lane: 7
+    type: 1
+  - tick: 191520
+    lane: 2
+    type: 1
+  - tick: 191520
+    lane: 2
+    type: 1
+  - tick: 192000
+    lane: 2
+    type: 1
+  - tick: 192000
+    lane: 1
+    type: 1
+  - tick: 192480
+    lane: 2
+    type: 1
+  - tick: 192960
+    lane: 2
+    type: 1
+  - tick: 192960
+    lane: 2
+    type: 1
+  - tick: 193440
+    lane: 2
+    type: 1
+  - tick: 193680
+    lane: 2
+    type: 1
+  - tick: 193920
+    lane: 2
+    type: 1
+  - tick: 193920
+    lane: 1
+    type: 1
+  - tick: 194400
+    lane: 2
+    type: 1
+  - tick: 194400
+    lane: 2
+    type: 1
+  - tick: 194880
+    lane: 2
+    type: 1
+  - tick: 195360
+    lane: 2
+    type: 1
+  - tick: 195840
+    lane: 1
+    type: 1
+  - tick: 195840
+    lane: 2
+    type: 1
+  - tick: 195840
+    lane: 0
+    type: 1
+  - tick: 195840
+    lane: 3
+    type: 1
+  - tick: 196320
+    lane: 2
+    type: 1
+  - tick: 196560
+    lane: 3
+    type: 1
+  - tick: 196560
+    lane: 0
+    type: 1
+  - tick: 196800
+    lane: 2
+    type: 1
+  - tick: 197280
+    lane: 3
+    type: 1
+  - tick: 197280
+    lane: 0
+    type: 1
+  - tick: 197280
+    lane: 2
+    type: 1
+  - tick: 197760
+    lane: 1
+    type: 1
+  - tick: 197760
+    lane: 5
+    type: 1
+  - tick: 197760
+    lane: 0
+    type: 1
+  - tick: 198720
+    lane: 7
+    type: 1
+  - tick: 198720
+    lane: 2
+    type: 1
+  - tick: 198720
+    lane: 6
+    type: 1
+  - tick: 199440
+    lane: 2
+    type: 1
+  - tick: 199440
+    lane: 7
+    type: 1
+  - tick: 199680
+    lane: 1
+    type: 1
+  - tick: 199680
+    lane: 2
+    type: 1
+  - tick: 200160
+    lane: 7
+    type: 1
+  - tick: 200160
+    lane: 2
+    type: 1
+  - tick: 200160
+    lane: 2
+    type: 1
+  - tick: 200640
+    lane: 2
+    type: 1
+  - tick: 201120
+    lane: 2
+    type: 1
+  - tick: 201600
+    lane: 7
+    type: 1
+  - tick: 201600
+    lane: 2
+    type: 1
+  - tick: 201600
+    lane: 2
+    type: 1
+  - tick: 201600
+    lane: 1
+    type: 1
+  - tick: 202080
+    lane: 2
+    type: 1
+  - tick: 202320
+    lane: 7
+    type: 1
+  - tick: 202320
+    lane: 2
+    type: 1
+  - tick: 202560
+    lane: 2
+    type: 1
+  - tick: 203040
+    lane: 7
+    type: 1
+  - tick: 203040
+    lane: 2
+    type: 1
+  - tick: 203040
+    lane: 2
+    type: 1
+  - tick: 203520
+    lane: 1
+    type: 1
+  - tick: 203520
+    lane: 2
+    type: 1
+  - tick: 204000
+    lane: 2
+    type: 1
+  - tick: 204480
+    lane: 2
+    type: 1
+  - tick: 204480
+    lane: 2
+    type: 1
+  - tick: 204960
+    lane: 2
+    type: 1
+  - tick: 205200
+    lane: 2
+    type: 1
+  - tick: 205440
+    lane: 2
+    type: 1
+  - tick: 205440
+    lane: 1
+    type: 1
+  - tick: 205920
+    lane: 2
+    type: 1
+  - tick: 205920
+    lane: 2
+    type: 1
+  - tick: 206400
+    lane: 2
+    type: 1
+  - tick: 206880
+    lane: 2
+    type: 1
+  - tick: 207360
+    lane: 3
+    type: 1
+  - tick: 207360
+    lane: 0
+    type: 1
+  - tick: 207360
+    lane: 2
+    type: 1
+  - tick: 207360
+    lane: 1
+    type: 1
+  - tick: 207840
+    lane: 2
+    type: 1
+  - tick: 208080
+    lane: 0
+    type: 1
+  - tick: 208080
+    lane: 3
+    type: 1
+  - tick: 208320
+    lane: 2
+    type: 1
+  - tick: 208800
+    lane: 3
+    type: 1
+  - tick: 208800
+    lane: 0
+    type: 1
+  - tick: 208800
+    lane: 2
+    type: 1
+  - tick: 209280
+    lane: 2
+    type: 1
+  - tick: 209280
+    lane: 1
+    type: 1
+  - tick: 209760
+    lane: 1
+    type: 1
+  - tick: 210000
+    lane: 1
+    type: 1
+  - tick: 210240
+    lane: 7
+    type: 1
+  - tick: 210240
+    lane: 2
+    type: 1
+  - tick: 210240
+    lane: 6
+    type: 1
+  - tick: 210960
+    lane: 7
+    type: 1
+  - tick: 210960
+    lane: 2
+    type: 1
+  - tick: 211200
+    lane: 2
+    type: 1
+  - tick: 211200
+    lane: 1
+    type: 1
+  - tick: 211680
+    lane: 2
+    type: 1
+  - tick: 211680
+    lane: 2
+    type: 1
+  - tick: 211680
+    lane: 7
+    type: 1
+  - tick: 212160
+    lane: 2
+    type: 1
+  - tick: 212640
+    lane: 2
+    type: 1
+  - tick: 213120
+    lane: 7
+    type: 1
+  - tick: 213120
+    lane: 2
+    type: 1
+  - tick: 213120
+    lane: 2
+    type: 1
+  - tick: 213120
+    lane: 1
+    type: 1
+  - tick: 213600
+    lane: 2
+    type: 1
+  - tick: 213840
+    lane: 2
+    type: 1
+  - tick: 213840
+    lane: 7
+    type: 1
+  - tick: 214080
+    lane: 2
+    type: 1
+  - tick: 214560
+    lane: 7
+    type: 1
+  - tick: 214560
+    lane: 2
+    type: 1
+  - tick: 214560
+    lane: 2
+    type: 1
+  - tick: 215040
+    lane: 2
+    type: 1
+  - tick: 215040
+    lane: 1
+    type: 1
+  - tick: 215520
+    lane: 2
+    type: 1
+  - tick: 216000
+    lane: 2
+    type: 1
+  - tick: 216000
+    lane: 2
+    type: 1
+  - tick: 216480
+    lane: 2
+    type: 1
+  - tick: 216720
+    lane: 2
+    type: 1
+  - tick: 216960
+    lane: 2
+    type: 1
+  - tick: 216960
+    lane: 1
+    type: 1
+  - tick: 217440
+    lane: 2
+    type: 1
+  - tick: 217440
+    lane: 2
+    type: 1
+  - tick: 217920
+    lane: 2
+    type: 1
+  - tick: 218400
+    lane: 2
+    type: 1
+  - tick: 218880
+    lane: 3
+    type: 1
+  - tick: 218880
+    lane: 0
+    type: 1
+  - tick: 218880
+    lane: 0
+    type: 1
+  - tick: 218880
+    lane: 5
+    type: 1
+  - tick: 218880
+    lane: 1
+    type: 1
+  - tick: 219600
+    lane: 3
+    type: 1
+  - tick: 219600
+    lane: 0
+    type: 1
+  - tick: 219840
+    lane: 2
+    type: 1
+  - tick: 220320
+    lane: 0
+    type: 1
+  - tick: 220320
+    lane: 3
+    type: 1
+  - tick: 220800
+    lane: 1
+    type: 1
+  - tick: 220800
+    lane: 0
+    type: 1
+  - tick: 220800
+    lane: 5
+    type: 1
+  - tick: 220800
+    lane: 1
+    type: 1
+  - tick: 221760
+    lane: 7
+    type: 1
+  - tick: 221760
+    lane: 2
+    type: 1
+  - tick: 221760
+    lane: 7
+    type: 1
+  - tick: 221760
+    lane: 2
+    type: 1
+  - tick: 221760
+    lane: 6
+    type: 1
+  - tick: 225600
+    lane: 0
+    type: 1
+  - tick: 225600
+    lane: 5
+    type: 1
+  - tick: 225600
+    lane: 1
+    type: 1
+  - tick: 226400
+    lane: 5
+    type: 1
+  - tick: 226560
+    lane: 5
+    type: 1
+  - tick: 226560
+    lane: 0
+    type: 1
+  - tick: 227040
+    lane: 1
+    type: 1
+  - tick: 227280
+    lane: 1
+    type: 1
+  - tick: 227520
+    lane: 0
+    type: 1
+  - tick: 227520
+    lane: 4
+    type: 1
+  - tick: 227760
+    lane: 4
+    type: 1
+  - tick: 227760
+    lane: 0
+    type: 1
+  - tick: 228000
+    lane: 5
+    type: 1
+  - tick: 228000
+    lane: 0
+    type: 1
+  - tick: 228240
+    lane: 0
+    type: 1
+  - tick: 228240
+    lane: 5
+    type: 1
+  - tick: 228480
+    lane: 1
+    type: 1
+  - tick: 228720
+    lane: 0
+    type: 1
+  - tick: 228720
+    lane: 4
+    type: 1
+  - tick: 228960
+    lane: 0
+    type: 1
+  - tick: 228960
+    lane: 5
+    type: 1
+  - tick: 229200
+    lane: 0
+    type: 1
+  - tick: 229200
+    lane: 5
+    type: 1
+  - tick: 229440
+    lane: 7
+    type: 1
+  - tick: 229440
+    lane: 2
+    type: 1
+  - tick: 229440
+    lane: 6
+    type: 1
+  - tick: 229920
+    lane: 7
+    type: 1
+  - tick: 229920
+    lane: 2
+    type: 1
+  - tick: 229920
+    lane: 2
+    type: 1
+  - tick: 230400
+    lane: 1
+    type: 1
+  - tick: 230400
+    lane: 2
+    type: 1
+  - tick: 230400
+    lane: 7
+    type: 1
+  - tick: 230400
+    lane: 2
+    type: 1
+  - tick: 230880
+    lane: 7
+    type: 1
+  - tick: 230880
+    lane: 2
+    type: 1
+  - tick: 230880
+    lane: 2
+    type: 1
+  - tick: 231360
+    lane: 7
+    type: 1
+  - tick: 231360
+    lane: 2
+    type: 1
+  - tick: 231360
+    lane: 2
+    type: 1
+  - tick: 231840
+    lane: 2
+    type: 1
+  - tick: 231840
+    lane: 7
+    type: 1
+  - tick: 231840
+    lane: 2
+    type: 1
+  - tick: 232320
+    lane: 7
+    type: 1
+  - tick: 232320
+    lane: 2
+    type: 1
+  - tick: 232320
+    lane: 2
+    type: 1
+  - tick: 232320
+    lane: 1
+    type: 1
+  - tick: 232800
+    lane: 2
+    type: 1
+  - tick: 232800
+    lane: 2
+    type: 1
+  - tick: 232800
+    lane: 7
+    type: 1
+  - tick: 233280
+    lane: 2
+    type: 1
+  - tick: 233280
+    lane: 7
+    type: 1
+  - tick: 233280
+    lane: 2
+    type: 1
+  - tick: 233760
+    lane: 7
+    type: 1
+  - tick: 233760
+    lane: 2
+    type: 1
+  - tick: 233760
+    lane: 2
+    type: 1
+  - tick: 234240
+    lane: 7
+    type: 1
+  - tick: 234240
+    lane: 2
+    type: 1
+  - tick: 234240
+    lane: 2
+    type: 1
+  - tick: 234240
+    lane: 1
+    type: 1
+  - tick: 234720
+    lane: 2
+    type: 1
+  - tick: 234720
+    lane: 7
+    type: 1
+  - tick: 234720
+    lane: 2
+    type: 1
+  - tick: 235200
+    lane: 7
+    type: 1
+  - tick: 235200
+    lane: 2
+    type: 1
+  - tick: 235200
+    lane: 2
+    type: 1
+  - tick: 235680
+    lane: 2
+    type: 1
+  - tick: 235680
+    lane: 2
+    type: 1
+  - tick: 235680
+    lane: 7
+    type: 1
+  - tick: 236160
+    lane: 1
+    type: 1
+  - tick: 236160
+    lane: 2
+    type: 1
+  - tick: 236160
+    lane: 7
+    type: 1
+  - tick: 236160
+    lane: 2
+    type: 1
+  - tick: 236640
+    lane: 7
+    type: 1
+  - tick: 236640
+    lane: 2
+    type: 1
+  - tick: 236640
+    lane: 2
+    type: 1
+  - tick: 237120
+    lane: 3
+    type: 1
+  - tick: 237120
+    lane: 0
+    type: 1
+  - tick: 237120
+    lane: 2
+    type: 1
+  - tick: 237600
+    lane: 2
+    type: 1
+  - tick: 237600
+    lane: 3
+    type: 1
+  - tick: 237600
+    lane: 0
+    type: 1
+  - tick: 238080
+    lane: 2
+    type: 1
+  - tick: 238080
+    lane: 1
+    type: 1
+  - tick: 238080
+    lane: 3
+    type: 1
+  - tick: 238080
+    lane: 0
+    type: 1
+  - tick: 238560
+    lane: 0
+    type: 1
+  - tick: 238560
+    lane: 2
+    type: 1
+  - tick: 238560
+    lane: 3
+    type: 1
+  - tick: 239040
+    lane: 3
+    type: 1
+  - tick: 239040
+    lane: 0
+    type: 1
+  - tick: 239040
+    lane: 2
+    type: 1
+  - tick: 239520
+    lane: 3
+    type: 1
+  - tick: 239520
+    lane: 0
+    type: 1
+  - tick: 239520
+    lane: 2
+    type: 1
+  - tick: 240000
+    lane: 3
+    type: 1
+  - tick: 240000
+    lane: 0
+    type: 1
+  - tick: 240000
+    lane: 2
+    type: 1
+  - tick: 240000
+    lane: 1
+    type: 1
+  - tick: 240480
+    lane: 3
+    type: 1
+  - tick: 240480
+    lane: 0
+    type: 1
+  - tick: 240480
+    lane: 2
+    type: 1
+  - tick: 240960
+    lane: 2
+    type: 1
+  - tick: 240960
+    lane: 2
+    type: 1
+  - tick: 241440
+    lane: 2
+    type: 1
+  - tick: 241440
+    lane: 2
+    type: 1
+  - tick: 241920
+    lane: 2
+    type: 1
+  - tick: 241920
+    lane: 2
+    type: 1
+  - tick: 241920
+    lane: 1
+    type: 1
+  - tick: 242400
+    lane: 2
+    type: 1
+  - tick: 242400
+    lane: 2
+    type: 1
+  - tick: 242880
+    lane: 2
+    type: 1
+  - tick: 242880
+    lane: 2
+    type: 1
+  - tick: 243360
+    lane: 2
+    type: 1
+  - tick: 243360
+    lane: 2
+    type: 1
+  - tick: 243840
+    lane: 2
+    type: 1
+  - tick: 243840
+    lane: 0
+    type: 1
+  - tick: 243840
+    lane: 5
+    type: 1
+  - tick: 243840
+    lane: 1
+    type: 1
+  - tick: 244320
+    lane: 2
+    type: 1
+  - tick: 244800
+    lane: 2
+    type: 1
+  - tick: 244800
+    lane: 6
+    type: 1
+  - tick: 244800
+    lane: 7
+    type: 1
+  - tick: 245280
+    lane: 2
+    type: 1
+  - tick: 245280
+    lane: 7
+    type: 1
+  - tick: 245760
+    lane: 7
+    type: 1
+  - tick: 245760
+    lane: 2
+    type: 1
+  - tick: 245760
+    lane: 2
+    type: 1
+  - tick: 245760
+    lane: 1
+    type: 1
+  - tick: 246240
+    lane: 7
+    type: 1
+  - tick: 246240
+    lane: 2
+    type: 1
+  - tick: 246240
+    lane: 2
+    type: 1
+  - tick: 246720
+    lane: 7
+    type: 1
+  - tick: 246720
+    lane: 2
+    type: 1
+  - tick: 246720
+    lane: 2
+    type: 1
+  - tick: 247200
+    lane: 7
+    type: 1
+  - tick: 247200
+    lane: 2
+    type: 1
+  - tick: 247200
+    lane: 2
+    type: 1
+  - tick: 247680
+    lane: 2
+    type: 1
+  - tick: 247680
+    lane: 1
+    type: 1
+  - tick: 247680
+    lane: 7
+    type: 1
+  - tick: 247680
+    lane: 2
+    type: 1
+  - tick: 248160
+    lane: 7
+    type: 1
+  - tick: 248160
+    lane: 2
+    type: 1
+  - tick: 248160
+    lane: 2
+    type: 1
+  - tick: 248640
+    lane: 7
+    type: 1
+  - tick: 248640
+    lane: 2
+    type: 1
+  - tick: 248640
+    lane: 2
+    type: 1
+  - tick: 249120
+    lane: 2
+    type: 1
+  - tick: 249120
+    lane: 2
+    type: 1
+  - tick: 249120
+    lane: 7
+    type: 1
+  - tick: 249600
+    lane: 7
+    type: 1
+  - tick: 249600
+    lane: 2
+    type: 1
+  - tick: 249600
+    lane: 2
+    type: 1
+  - tick: 249600
+    lane: 1
+    type: 1
+  - tick: 250080
+    lane: 2
+    type: 1
+  - tick: 250080
+    lane: 7
+    type: 1
+  - tick: 250080
+    lane: 2
+    type: 1
+  - tick: 250560
+    lane: 2
+    type: 1
+  - tick: 250560
+    lane: 2
+    type: 1
+  - tick: 250560
+    lane: 7
+    type: 1
+  - tick: 251040
+    lane: 2
+    type: 1
+  - tick: 251040
+    lane: 2
+    type: 1
+  - tick: 251040
+    lane: 7
+    type: 1
+  - tick: 251520
+    lane: 7
+    type: 1
+  - tick: 251520
+    lane: 2
+    type: 1
+  - tick: 251520
+    lane: 2
+    type: 1
+  - tick: 251520
+    lane: 1
+    type: 1
+  - tick: 252000
+    lane: 7
+    type: 1
+  - tick: 252000
+    lane: 2
+    type: 1
+  - tick: 252000
+    lane: 2
+    type: 1
+  - tick: 252480
+    lane: 2
+    type: 1
+  - tick: 252480
+    lane: 2
+    type: 1
+  - tick: 252960
+    lane: 2
+    type: 1
+  - tick: 252960
+    lane: 2
+    type: 1
+  - tick: 253440
+    lane: 2
+    type: 1
+  - tick: 253440
+    lane: 2
+    type: 1
+  - tick: 253440
+    lane: 1
+    type: 1
+  - tick: 253920
+    lane: 2
+    type: 1
+  - tick: 253920
+    lane: 2
+    type: 1
+  - tick: 254400
+    lane: 2
+    type: 1
+  - tick: 254400
+    lane: 2
+    type: 1
+  - tick: 254880
+    lane: 2
+    type: 1
+  - tick: 254880
+    lane: 2
+    type: 1
+  - tick: 255360
+    lane: 2
+    type: 1
+  - tick: 255360
+    lane: 2
+    type: 1
+  - tick: 255360
+    lane: 1
+    type: 1
+  - tick: 255840
+    lane: 2
+    type: 1
+  - tick: 255840
+    lane: 2
+    type: 1
+  - tick: 256320
+    lane: 2
+    type: 1
+  - tick: 256320
+    lane: 2
+    type: 1
+  - tick: 256800
+    lane: 2
+    type: 1
+  - tick: 256800
+    lane: 2
+    type: 1
+  - tick: 257280
+    lane: 2
+    type: 1
+  - tick: 257280
+    lane: 2
+    type: 1
+  - tick: 257280
+    lane: 1
+    type: 1
+  - tick: 257760
+    lane: 2
+    type: 1
+  - tick: 257760
+    lane: 2
+    type: 1
+  - tick: 258240
+    lane: 2
+    type: 1
+  - tick: 258240
+    lane: 2
+    type: 1
+  - tick: 258720
+    lane: 2
+    type: 1
+  - tick: 258720
+    lane: 0
+    type: 1
+  - tick: 258720
+    lane: 5
+    type: 1
+  - tick: 258720
+    lane: 1
+    type: 1
+  - tick: 259200
+    lane: 2
+    type: 1
+  - tick: 259200
+    lane: 0
+    type: 1
+  - tick: 259200
+    lane: 5
+    type: 1
+  - tick: 259200
+    lane: 1
+    type: 1
+  - tick: 259680
+    lane: 2
+    type: 1
+  - tick: 260160
+    lane: 3
+    type: 1
+  - tick: 260160
+    lane: 0
+    type: 1
+  - tick: 260160
+    lane: 6
+    type: 1
+  - tick: 260640
+    lane: 3
+    type: 1
+  - tick: 260640
+    lane: 0
+    type: 1
+  - tick: 261120
+    lane: 1
+    type: 1
+  - tick: 261120
+    lane: 6
+    type: 1
+  - tick: 261120
+    lane: 3
+    type: 1
+  - tick: 261120
+    lane: 0
+    type: 1
+  - tick: 261600
+    lane: 3
+    type: 1
+  - tick: 261600
+    lane: 0
+    type: 1
+  - tick: 262080
+    lane: 3
+    type: 1
+  - tick: 262080
+    lane: 0
+    type: 1
+  - tick: 262080
+    lane: 6
+    type: 1
+  - tick: 262560
+    lane: 3
+    type: 1
+  - tick: 262560
+    lane: 0
+    type: 1
+  - tick: 263040
+    lane: 6
+    type: 1
+  - tick: 263040
+    lane: 1
+    type: 1
+  - tick: 263040
+    lane: 3
+    type: 1
+  - tick: 263040
+    lane: 0
+    type: 1
+  - tick: 263520
+    lane: 3
+    type: 1
+  - tick: 263520
+    lane: 0
+    type: 1
+  - tick: 264000
+    lane: 2
+    type: 1
+  - tick: 264000
+    lane: 6
+    type: 1
+  - tick: 264480
+    lane: 2
+    type: 1
+  - tick: 264960
+    lane: 1
+    type: 1
+  - tick: 264960
+    lane: 6
+    type: 1
+  - tick: 264960
+    lane: 2
+    type: 1
+  - tick: 265440
+    lane: 2
+    type: 1
+  - tick: 265920
+    lane: 2
+    type: 1
+  - tick: 265920
+    lane: 6
+    type: 1
+  - tick: 266400
+    lane: 2
+    type: 1
+  - tick: 266880
+    lane: 2
+    type: 1
+  - tick: 266880
+    lane: 1
+    type: 1
+  - tick: 266880
+    lane: 6
+    type: 1
+  - tick: 267360
+    lane: 2
+    type: 1
+  - tick: 267840
+    lane: 3
+    type: 1
+  - tick: 267840
+    lane: 0
+    type: 1
+  - tick: 267840
+    lane: 6
+    type: 1
+  - tick: 267840
+    lane: 6
+    type: 1
+  - tick: 268320
+    lane: 3
+    type: 1
+  - tick: 268320
+    lane: 0
+    type: 1
+  - tick: 268800
+    lane: 6
+    type: 1
+  - tick: 268800
+    lane: 1
+    type: 1
+  - tick: 268800
+    lane: 3
+    type: 1
+  - tick: 268800
+    lane: 0
+    type: 1
+  - tick: 269280
+    lane: 3
+    type: 1
+  - tick: 269280
+    lane: 0
+    type: 1
+  - tick: 269760
+    lane: 3
+    type: 1
+  - tick: 269760
+    lane: 0
+    type: 1
+  - tick: 269760
+    lane: 6
+    type: 1
+  - tick: 270240
+    lane: 0
+    type: 1
+  - tick: 270240
+    lane: 3
+    type: 1
+  - tick: 270720
+    lane: 6
+    type: 1
+  - tick: 270720
+    lane: 1
+    type: 1
+  - tick: 270720
+    lane: 3
+    type: 1
+  - tick: 270720
+    lane: 0
+    type: 1
+  - tick: 271200
+    lane: 3
+    type: 1
+  - tick: 271200
+    lane: 0
+    type: 1
+  - tick: 271680
+    lane: 2
+    type: 1
+  - tick: 271680
+    lane: 6
+    type: 1
+  - tick: 272160
+    lane: 2
+    type: 1
+  - tick: 272640
+    lane: 6
+    type: 1
+  - tick: 272640
+    lane: 2
+    type: 1
+  - tick: 272640
+    lane: 1
+    type: 1
+  - tick: 273120
+    lane: 2
+    type: 1
+  - tick: 273600
+    lane: 2
+    type: 1
+  - tick: 273600
+    lane: 6
+    type: 1
+  - tick: 274080
+    lane: 2
+    type: 1
+  - tick: 274560
+    lane: 2
+    type: 1
+  - tick: 274560
+    lane: 1
+    type: 1
+  - tick: 274560
+    lane: 6
+    type: 1
+  - tick: 275040
+    lane: 2
+    type: 1
+  - tick: 275520
+    lane: 7
+    type: 1
+  - tick: 275520
+    lane: 2
+    type: 1
+  - tick: 275520
+    lane: 6
+    type: 1
+  - tick: 275520
+    lane: 6
+    type: 1
+  - tick: 276000
+    lane: 7
+    type: 1
+  - tick: 276000
+    lane: 2
+    type: 1
+  - tick: 276480
+    lane: 6
+    type: 1
+  - tick: 276480
+    lane: 1
+    type: 1
+  - tick: 276480
+    lane: 7
+    type: 1
+  - tick: 276480
+    lane: 2
+    type: 1
+  - tick: 276960
+    lane: 7
+    type: 1
+  - tick: 276960
+    lane: 2
+    type: 1
+  - tick: 277440
+    lane: 7
+    type: 1
+  - tick: 277440
+    lane: 2
+    type: 1
+  - tick: 277440
+    lane: 6
+    type: 1
+  - tick: 277920
+    lane: 7
+    type: 1
+  - tick: 277920
+    lane: 2
+    type: 1
+  - tick: 278400
+    lane: 7
+    type: 1
+  - tick: 278400
+    lane: 2
+    type: 1
+  - tick: 278400
+    lane: 1
+    type: 1
+  - tick: 278400
+    lane: 6
+    type: 1
+  - tick: 278880
+    lane: 7
+    type: 1
+  - tick: 278880
+    lane: 2
+    type: 1
+  - tick: 279360
+    lane: 2
+    type: 1
+  - tick: 279360
+    lane: 7
+    type: 1
+  - tick: 279360
+    lane: 6
+    type: 1
+  - tick: 279840
+    lane: 2
+    type: 1
+  - tick: 279840
+    lane: 7
+    type: 1
+  - tick: 280320
+    lane: 6
+    type: 1
+  - tick: 280320
+    lane: 1
+    type: 1
+  - tick: 280320
+    lane: 2
+    type: 1
+  - tick: 280320
+    lane: 7
+    type: 1
+  - tick: 280800
+    lane: 7
+    type: 1
+  - tick: 280800
+    lane: 2
+    type: 1
+  - tick: 281280
+    lane: 7
+    type: 1
+  - tick: 281280
+    lane: 2
+    type: 1
+  - tick: 281280
+    lane: 6
+    type: 1
+  - tick: 281760
+    lane: 7
+    type: 1
+  - tick: 281760
+    lane: 2
+    type: 1
+  - tick: 282240
+    lane: 6
+    type: 1
+  - tick: 282240
+    lane: 1
+    type: 1
+  - tick: 282240
+    lane: 7
+    type: 1
+  - tick: 282240
+    lane: 2
+    type: 1
+  - tick: 282720
+    lane: 7
+    type: 1
+  - tick: 282720
+    lane: 2
+    type: 1
+  - tick: 283200
+    lane: 2
+    type: 1
+  - tick: 283200
+    lane: 6
+    type: 1
+  - tick: 283680
+    lane: 2
+    type: 1
+  - tick: 284160
+    lane: 6
+    type: 1
+  - tick: 284160
+    lane: 2
+    type: 1
+  - tick: 284160
+    lane: 1
+    type: 1
+  - tick: 284640
+    lane: 2
+    type: 1
+  - tick: 285120
+    lane: 2
+    type: 1
+  - tick: 285120
+    lane: 6
+    type: 1
+  - tick: 285600
+    lane: 2
+    type: 1
+  - tick: 286080
+    lane: 2
+    type: 1
+  - tick: 286080
+    lane: 1
+    type: 1
+  - tick: 286080
+    lane: 6
+    type: 1
+  - tick: 286560
+    lane: 2
+    type: 1
+  - tick: 287040
+    lane: 2
+    type: 1
+  - tick: 287040
+    lane: 6
+    type: 1
+  - tick: 287520
+    lane: 2
+    type: 1
+  - tick: 288000
+    lane: 2
+    type: 1
+  - tick: 288000
+    lane: 1
+    type: 1
+  - tick: 288000
+    lane: 6
+    type: 1
+  - tick: 288480
+    lane: 2
+    type: 1
+  - tick: 288960
+    lane: 6
+    type: 1
+  - tick: 288960
+    lane: 2
+    type: 1
+  - tick: 289440
+    lane: 2
+    type: 1
+  - tick: 289920
+    lane: 2
+    type: 1
+  - tick: 289920
+    lane: 2
+    type: 1
+  - tick: 289920
+    lane: 1
+    type: 1
+  - tick: 290400
+    lane: 2
+    type: 1
+  - tick: 290880
+    lane: 7
+    type: 1
+  - tick: 290880
+    lane: 2
+    type: 1
+  - tick: 290880
+    lane: 6
+    type: 1
+  - tick: 291600
+    lane: 7
+    type: 1
+  - tick: 291600
+    lane: 2
+    type: 1
+  - tick: 292320
+    lane: 7
+    type: 1
+  - tick: 292320
+    lane: 2
+    type: 1
+  - tick: 292320
+    lane: 0
+    type: 1
+  - tick: 292320
+    lane: 4
+    type: 1
+  - tick: 293760
+    lane: 0
+    type: 1
+  - tick: 293760
+    lane: 5
+    type: 1
+  - tick: 293760
+    lane: 5
+    type: 1
+  - tick: 293760
+    lane: 7
+    type: 1
+  - tick: 293760
+    lane: 2
+    type: 1
+  - tick: 294480
+    lane: 7
+    type: 1
+  - tick: 294480
+    lane: 2
+    type: 1
+  - tick: 294480
+    lane: 5
+    type: 1
+  - tick: 294480
+    lane: 0
+    type: 1
+  - tick: 295200
+    lane: 5
+    type: 1
+  - tick: 295200
+    lane: 0
+    type: 1
+  - tick: 295200
+    lane: 7
+    type: 1
+  - tick: 295200
+    lane: 2
+    type: 1
+  - tick: 296640
+    lane: 2
+    type: 1
+  - tick: 296640
+    lane: 5
+    type: 1
+  - tick: 296640
+    lane: 5
+    type: 1
+  - tick: 296640
+    lane: 0
+    type: 1
+  - tick: 297360
+    lane: 5
+    type: 1
+  - tick: 297360
+    lane: 2
+    type: 1
+  - tick: 297360
+    lane: 0
+    type: 1
+  - tick: 298080
+    lane: 5
+    type: 1
+  - tick: 298080
+    lane: 0
+    type: 1
+  - tick: 298080
+    lane: 5
+    type: 1
+  - tick: 298080
+    lane: 2
+    type: 1
+  - tick: 299520
+    lane: 3
+    type: 1
+  - tick: 299520
+    lane: 0
+    type: 1
+  - tick: 299520
+    lane: 5
+    type: 1
+  - tick: 299520
+    lane: 5
+    type: 1
+  - tick: 299520
+    lane: 0
+    type: 1
+  - tick: 300240
+    lane: 3
+    type: 1
+  - tick: 300240
+    lane: 0
+    type: 1
+  - tick: 300240
+    lane: 5
+    type: 1
+  - tick: 300240
+    lane: 0
+    type: 1
+  - tick: 300960
+    lane: 3
+    type: 1
+  - tick: 300960
+    lane: 0
+    type: 1
+  - tick: 300960
+    lane: 0
+    type: 1
+  - tick: 300960
+    lane: 5
+    type: 1
+  - tick: 301440
+    lane: 1
+    type: 1
+  - tick: 301680
+    lane: 1
+    type: 1
+  - tick: 301920
+    lane: 2
+    type: 1
+  - tick: 302400
+    lane: 7
+    type: 1
+  - tick: 302400
+    lane: 2
+    type: 1
+  - tick: 302400
+    lane: 6
+    type: 1
+  - tick: 303120
+    lane: 7
+    type: 1
+  - tick: 303120
+    lane: 2
+    type: 1
+  - tick: 303120
+    lane: 0
+    type: 1
+  - tick: 303120
+    lane: 5
+    type: 1
+  - tick: 303840
+    lane: 5
+    type: 1
+  - tick: 303840
+    lane: 0
+    type: 1
+  - tick: 303840
+    lane: 2
+    type: 1
+  - tick: 303840
+    lane: 7
+    type: 1
+  - tick: 305280
+    lane: 7
+    type: 1
+  - tick: 305280
+    lane: 2
+    type: 1
+  - tick: 305280
+    lane: 5
+    type: 1
+  - tick: 305280
+    lane: 5
+    type: 1
+  - tick: 305280
+    lane: 0
+    type: 1
+  - tick: 306000
+    lane: 5
+    type: 1
+  - tick: 306000
+    lane: 0
+    type: 1
+  - tick: 306000
+    lane: 7
+    type: 1
+  - tick: 306000
+    lane: 2
+    type: 1
+  - tick: 306720
+    lane: 7
+    type: 1
+  - tick: 306720
+    lane: 2
+    type: 1
+  - tick: 306720
+    lane: 0
+    type: 1
+  - tick: 306720
+    lane: 5
+    type: 1
+  - tick: 308160
+    lane: 2
+    type: 1
+  - tick: 308160
+    lane: 5
+    type: 1
+  - tick: 308160
+    lane: 0
+    type: 1
+  - tick: 308160
+    lane: 5
+    type: 1
+  - tick: 308880
+    lane: 2
+    type: 1
+  - tick: 308880
+    lane: 5
+    type: 1
+  - tick: 308880
+    lane: 0
+    type: 1
+  - tick: 309600
+    lane: 2
+    type: 1
+  - tick: 309600
+    lane: 0
+    type: 1
+  - tick: 309600
+    lane: 5
+    type: 1
+  - tick: 311040
+    lane: 5
+    type: 1
+  - tick: 311040
+    lane: 0
+    type: 1
+  - tick: 311040
+    lane: 5
+    type: 1
+  - tick: 311040
+    lane: 3
+    type: 1
+  - tick: 311040
+    lane: 0
+    type: 1
+  - tick: 311760
+    lane: 3
+    type: 1
+  - tick: 311760
+    lane: 0
+    type: 1
+  - tick: 311760
+    lane: 5
+    type: 1
+  - tick: 311760
+    lane: 0
+    type: 1
+  - tick: 312480
+    lane: 0
+    type: 1
+  - tick: 312480
+    lane: 4
+    type: 1
+  - tick: 312480
+    lane: 3
+    type: 1
+  - tick: 312480
+    lane: 0
+    type: 1
+  - tick: 312720
+    lane: 0
+    type: 1
+  - tick: 312720
+    lane: 4
+    type: 1
+  - tick: 312960
+    lane: 0
+    type: 1
+  - tick: 312960
+    lane: 5
+    type: 1
+  - tick: 313200
+    lane: 0
+    type: 1
+  - tick: 313200
+    lane: 5
+    type: 1
+  - tick: 313440
+    lane: 5
+    type: 1
+  - tick: 313440
+    lane: 0
+    type: 1
+  - tick: 313920
+    lane: 6
+    type: 1
+  - tick: 313920
+    lane: 2
+    type: 1
+  - tick: 313920
+    lane: 7
+    type: 1
+  - tick: 314640
+    lane: 7
+    type: 1
+  - tick: 314640
+    lane: 2
+    type: 1
+  - tick: 314640
+    lane: 5
+    type: 1
+  - tick: 314640
+    lane: 0
+    type: 1
+  - tick: 315360
+    lane: 7
+    type: 1
+  - tick: 315360
+    lane: 2
+    type: 1
+  - tick: 315360
+    lane: 0
+    type: 1
+  - tick: 315360
+    lane: 5
+    type: 1
+  - tick: 316800
+    lane: 7
+    type: 1
+  - tick: 316800
+    lane: 2
+    type: 1
+  - tick: 316800
+    lane: 5
+    type: 1
+  - tick: 316800
+    lane: 5
+    type: 1
+  - tick: 316800
+    lane: 0
+    type: 1
+  - tick: 317520
+    lane: 0
+    type: 1
+  - tick: 317520
+    lane: 5
+    type: 1
+  - tick: 317520
+    lane: 7
+    type: 1
+  - tick: 317520
+    lane: 2
+    type: 1
+  - tick: 318240
+    lane: 7
+    type: 1
+  - tick: 318240
+    lane: 2
+    type: 1
+  - tick: 318240
+    lane: 0
+    type: 1
+  - tick: 318240
+    lane: 5
+    type: 1
+  - tick: 319680
+    lane: 5
+    type: 1
+  - tick: 319680
+    lane: 2
+    type: 1
+  - tick: 319680
+    lane: 5
+    type: 1
+  - tick: 319680
+    lane: 0
+    type: 1
+  - tick: 320400
+    lane: 2
+    type: 1
+  - tick: 320400
+    lane: 5
+    type: 1
+  - tick: 320400
+    lane: 0
+    type: 1
+  - tick: 321120
+    lane: 2
+    type: 1
+  - tick: 321120
+    lane: 0
+    type: 1
+  - tick: 321120
+    lane: 5
+    type: 1
+  - tick: 322560
+    lane: 0
+    type: 1
+  - tick: 322560
+    lane: 5
+    type: 1
+  - tick: 322560
+    lane: 5
+    type: 1
+  - tick: 322560
+    lane: 3
+    type: 1
+  - tick: 322560
+    lane: 0
+    type: 1
+  - tick: 323280
+    lane: 3
+    type: 1
+  - tick: 323280
+    lane: 0
+    type: 1
+  - tick: 323280
+    lane: 5
+    type: 1
+  - tick: 323280
+    lane: 0
+    type: 1
+  - tick: 324000
+    lane: 5
+    type: 1
+  - tick: 324000
+    lane: 3
+    type: 1
+  - tick: 324000
+    lane: 0
+    type: 1
+  - tick: 324000
+    lane: 0
+    type: 1
+  - tick: 324240
+    lane: 0
+    type: 1
+  - tick: 324240
+    lane: 5
+    type: 1
+  - tick: 324480
+    lane: 1
+    type: 1
+  - tick: 324720
+    lane: 1
+    type: 1
+  - tick: 324960
+    lane: 0
+    type: 1
+  - tick: 324960
+    lane: 4
+    type: 1
+  - tick: 325200
+    lane: 4
+    type: 1
+  - tick: 325200
+    lane: 0
+    type: 1
+  - tick: 325440
+    lane: 0
+    type: 1
+  - tick: 325440
+    lane: 5
+    type: 1
+  - tick: 325440
+    lane: 7
+    type: 1
+  - tick: 325440
+    lane: 2
+    type: 1
+  - tick: 325440
+    lane: 6
+    type: 1
+  - tick: 326160
+    lane: 7
+    type: 1
+  - tick: 326160
+    lane: 2
+    type: 1
+  - tick: 326160
+    lane: 5
+    type: 1
+  - tick: 326160
+    lane: 0
+    type: 1
+  - tick: 326400
+    lane: 0
+    type: 1
+  - tick: 326400
+    lane: 5
+    type: 1
+  - tick: 326640
+    lane: 0
+    type: 1
+  - tick: 326640
+    lane: 5
+    type: 1
+  - tick: 326880
+    lane: 0
+    type: 1
+  - tick: 326880
+    lane: 7
+    type: 1
+  - tick: 326880
+    lane: 2
+    type: 1
+  - tick: 326880
+    lane: 5
+    type: 1
+  - tick: 327600
+    lane: 0
+    type: 1
+  - tick: 327600
+    lane: 5
+    type: 1
+  - tick: 327840
+    lane: 5
+    type: 1
+  - tick: 327840
+    lane: 0
+    type: 1
+  - tick: 328320
+    lane: 7
+    type: 1
+  - tick: 328320
+    lane: 2
+    type: 1
+  - tick: 328320
+    lane: 5
+    type: 1
+  - tick: 328320
+    lane: 5
+    type: 1
+  - tick: 328320
+    lane: 0
+    type: 1
+  - tick: 329040
+    lane: 7
+    type: 1
+  - tick: 329040
+    lane: 2
+    type: 1
+  - tick: 329040
+    lane: 5
+    type: 1
+  - tick: 329040
+    lane: 0
+    type: 1
+  - tick: 329280
+    lane: 5
+    type: 1
+  - tick: 329760
+    lane: 7
+    type: 1
+  - tick: 329760
+    lane: 2
+    type: 1
+  - tick: 329760
+    lane: 0
+    type: 1
+  - tick: 329760
+    lane: 5
+    type: 1
+  - tick: 331200
+    lane: 5
+    type: 1
+  - tick: 331200
+    lane: 0
+    type: 1
+  - tick: 331200
+    lane: 2
+    type: 1
+  - tick: 331200
+    lane: 5
+    type: 1
+  - tick: 331920
+    lane: 2
+    type: 1
+  - tick: 331920
+    lane: 5
+    type: 1
+  - tick: 331920
+    lane: 0
+    type: 1
+  - tick: 332160
+    lane: 5
+    type: 1
+  - tick: 332640
+    lane: 2
+    type: 1
+  - tick: 332640
+    lane: 0
+    type: 1
+  - tick: 332640
+    lane: 5
+    type: 1
+  - tick: 334080
+    lane: 0
+    type: 1
+  - tick: 334080
+    lane: 5
+    type: 1
+  - tick: 334080
+    lane: 3
+    type: 1
+  - tick: 334080
+    lane: 0
+    type: 1
+  - tick: 334080
+    lane: 5
+    type: 1
+  - tick: 334800
+    lane: 3
+    type: 1
+  - tick: 334800
+    lane: 0
+    type: 1
+  - tick: 334800
+    lane: 5
+    type: 1
+  - tick: 334800
+    lane: 0
+    type: 1
+  - tick: 335520
+    lane: 5
+    type: 1
+  - tick: 335520
+    lane: 0
+    type: 1
+  - tick: 335520
+    lane: 3
+    type: 1
+  - tick: 335520
+    lane: 0
+    type: 1
+  - tick: 335760
+    lane: 0
+    type: 1
+  - tick: 335760
+    lane: 5
+    type: 1
+  - tick: 336000
+    lane: 5
+    type: 1
+  - tick: 336000
+    lane: 1
+    type: 1
+  - tick: 336960
+    lane: 6
+    type: 1
+  - tick: 336960
+    lane: 7
+    type: 1
+  - tick: 336960
+    lane: 2
+    type: 1
+  - tick: 336960
+    lane: 6
+    type: 1
+  - tick: 336960
+    lane: 3
+    type: 1
+  - tick: 337680
+    lane: 6
+    type: 1
+  - tick: 337680
+    lane: 3
+    type: 1
+  - tick: 337680
+    lane: 7
+    type: 1
+  - tick: 337680
+    lane: 2
+    type: 1
+  - tick: 337680
+    lane: 6
+    type: 1
+  - tick: 338400
+    lane: 2
+    type: 1
+  - tick: 338400
+    lane: 6
+    type: 1
+  - tick: 338400
+    lane: 3
+    type: 1
+  - tick: 338400
+    lane: 6
+    type: 1
+  - tick: 338400
+    lane: 7
+    type: 1
+  - tick: 338880
+    lane: 6
+    type: 1
+  - tick: 338880
+    lane: 2
+    type: 1
+  - tick: 338880
+    lane: 1
+    type: 1
+  - tick: 339120
+    lane: 6
+    type: 1
+  - tick: 339120
+    lane: 2
+    type: 1
+  - tick: 339120
+    lane: 1
+    type: 1
+  - tick: 339360
+    lane: 1
+    type: 1
+  - tick: 339360
+    lane: 6
+    type: 1
+  - tick: 339360
+    lane: 2
+    type: 1
+  - tick: 339600
+    lane: 2
+    type: 1
+  - tick: 339600
+    lane: 1
+    type: 1
+  - tick: 339600
+    lane: 6
+    type: 1
+  - tick: 339840
+    lane: 7
+    type: 1
+  - tick: 339840
+    lane: 2
+    type: 1
+  - tick: 339840
+    lane: 6
+    type: 1
+  - tick: 339840
+    lane: 3
+    type: 1
+  - tick: 339840
+    lane: 6
+    type: 1
+  - tick: 340560
+    lane: 6
+    type: 1
+  - tick: 340560
+    lane: 2
+    type: 1
+  - tick: 340560
+    lane: 6
+    type: 1
+  - tick: 340560
+    lane: 3
+    type: 1
+  - tick: 340560
+    lane: 7
+    type: 1
+  - tick: 341280
+    lane: 6
+    type: 1
+  - tick: 341280
+    lane: 3
+    type: 1
+  - tick: 341280
+    lane: 7
+    type: 1
+  - tick: 341280
+    lane: 2
+    type: 1
+  - tick: 341280
+    lane: 6
+    type: 1
+  - tick: 341520
+    lane: 1
+    type: 0
+  - tick: 341760
+    lane: 6
+    type: 1
+  - tick: 341760
+    lane: 2
+    type: 1
+  - tick: 341760
+    lane: 1
+    type: 1
+  - tick: 342000
+    lane: 6
+    type: 1
+  - tick: 342000
+    lane: 2
+    type: 1
+  - tick: 342000
+    lane: 1
+    type: 1
+  - tick: 342240
+    lane: 6
+    type: 1
+  - tick: 342240
+    lane: 2
+    type: 1
+  - tick: 342240
+    lane: 1
+    type: 1
+  - tick: 342480
+    lane: 2
+    type: 1
+  - tick: 342480
+    lane: 1
+    type: 1
+  - tick: 342480
+    lane: 6
+    type: 1
+  - tick: 342720
+    lane: 6
+    type: 1
+  - tick: 342720
+    lane: 3
+    type: 1
+  - tick: 342720
+    lane: 2
+    type: 1
+  - tick: 342720
+    lane: 6
+    type: 1
+  - tick: 343440
+    lane: 6
+    type: 1
+  - tick: 343440
+    lane: 6
+    type: 1
+  - tick: 343440
+    lane: 3
+    type: 1
+  - tick: 343440
+    lane: 2
+    type: 1
+  - tick: 344160
+    lane: 6
+    type: 1
+  - tick: 344160
+    lane: 3
+    type: 1
+  - tick: 344160
+    lane: 2
+    type: 1
+  - tick: 344160
+    lane: 6
+    type: 1
+  - tick: 344400
+    lane: 1
+    type: 0
+  - tick: 344640
+    lane: 2
+    type: 1
+  - tick: 344640
+    lane: 1
+    type: 1
+  - tick: 344640
+    lane: 6
+    type: 1
+  - tick: 344880
+    lane: 1
+    type: 1
+  - tick: 344880
+    lane: 2
+    type: 1
+  - tick: 344880
+    lane: 6
+    type: 1
+  - tick: 345120
+    lane: 6
+    type: 1
+  - tick: 345120
+    lane: 2
+    type: 1
+  - tick: 345120
+    lane: 1
+    type: 1
+  - tick: 345360
+    lane: 6
+    type: 1
+  - tick: 345360
+    lane: 2
+    type: 1
+  - tick: 345360
+    lane: 1
+    type: 1
+  - tick: 345600
+    lane: 3
+    type: 1
+  - tick: 345600
+    lane: 0
+    type: 1
+  - tick: 345600
+    lane: 6
+    type: 1
+  - tick: 346320
+    lane: 3
+    type: 1
+  - tick: 346320
+    lane: 0
+    type: 1
+  - tick: 346320
+    lane: 6
+    type: 1
+  - tick: 347040
+    lane: 3
+    type: 1
+  - tick: 347040
+    lane: 0
+    type: 1
+  - tick: 347520
+    lane: 6
+    type: 1
+  - tick: 347520
+    lane: 1
+    type: 1
+  - tick: 347520
+    lane: 3
+    type: 1
+  - tick: 347520
+    lane: 5
+    type: 1
+  - tick: 348480
+    lane: 6
+    type: 1
+  - tick: 348480
+    lane: 3
+    type: 1
+  - tick: 348480
+    lane: 7
+    type: 1
+  - tick: 348480
+    lane: 2
+    type: 1
+  - tick: 348480
+    lane: 6
+    type: 1
+  - tick: 349200
+    lane: 7
+    type: 1
+  - tick: 349200
+    lane: 6
+    type: 1
+  - tick: 349200
+    lane: 2
+    type: 1
+  - tick: 349200
+    lane: 3
+    type: 1
+  - tick: 349200
+    lane: 6
+    type: 1
+  - tick: 349920
+    lane: 6
+    type: 1
+  - tick: 349920
+    lane: 3
+    type: 1
+  - tick: 349920
+    lane: 7
+    type: 1
+  - tick: 349920
+    lane: 2
+    type: 1
+  - tick: 349920
+    lane: 6
+    type: 1
+  - tick: 350160
+    lane: 1
+    type: 0
+  - tick: 350400
+    lane: 1
+    type: 1
+  - tick: 350400
+    lane: 2
+    type: 1
+  - tick: 350400
+    lane: 6
+    type: 1
+  - tick: 350640
+    lane: 6
+    type: 1
+  - tick: 350640
+    lane: 2
+    type: 1
+  - tick: 350640
+    lane: 1
+    type: 1
+  - tick: 350880
+    lane: 6
+    type: 1
+  - tick: 350880
+    lane: 2
+    type: 1
+  - tick: 350880
+    lane: 1
+    type: 1
+  - tick: 351120
+    lane: 1
+    type: 1
+  - tick: 351120
+    lane: 2
+    type: 1
+  - tick: 351120
+    lane: 6
+    type: 1
+  - tick: 351360
+    lane: 6
+    type: 1
+  - tick: 351360
+    lane: 3
+    type: 1
+  - tick: 351360
+    lane: 7
+    type: 1
+  - tick: 351360
+    lane: 2
+    type: 1
+  - tick: 351360
+    lane: 6
+    type: 1
+  - tick: 352080
+    lane: 6
+    type: 1
+  - tick: 352080
+    lane: 2
+    type: 1
+  - tick: 352080
+    lane: 7
+    type: 1
+  - tick: 352080
+    lane: 3
+    type: 1
+  - tick: 352080
+    lane: 6
+    type: 1
+  - tick: 352800
+    lane: 6
+    type: 1
+  - tick: 352800
+    lane: 3
+    type: 1
+  - tick: 352800
+    lane: 7
+    type: 1
+  - tick: 352800
+    lane: 2
+    type: 1
+  - tick: 352800
+    lane: 6
+    type: 1
+  - tick: 353040
+    lane: 1
+    type: 0
+  - tick: 353280
+    lane: 1
+    type: 1
+  - tick: 353280
+    lane: 6
+    type: 1
+  - tick: 353280
+    lane: 2
+    type: 1
+  - tick: 353520
+    lane: 6
+    type: 1
+  - tick: 353520
+    lane: 2
+    type: 1
+  - tick: 353520
+    lane: 1
+    type: 1
+  - tick: 353760
+    lane: 1
+    type: 1
+  - tick: 353760
+    lane: 6
+    type: 1
+  - tick: 353760
+    lane: 2
+    type: 1
+  - tick: 354000
+    lane: 1
+    type: 1
+  - tick: 354000
+    lane: 6
+    type: 1
+  - tick: 354000
+    lane: 2
+    type: 1
+  - tick: 354240
+    lane: 6
+    type: 1
+  - tick: 354240
+    lane: 3
+    type: 1
+  - tick: 354240
+    lane: 2
+    type: 1
+  - tick: 354240
+    lane: 6
+    type: 1
+  - tick: 354960
+    lane: 2
+    type: 1
+  - tick: 354960
+    lane: 6
+    type: 1
+  - tick: 354960
+    lane: 6
+    type: 1
+  - tick: 354960
+    lane: 3
+    type: 1
+  - tick: 355680
+    lane: 6
+    type: 1
+  - tick: 355680
+    lane: 3
+    type: 1
+  - tick: 355680
+    lane: 2
+    type: 1
+  - tick: 355680
+    lane: 6
+    type: 1
+  - tick: 355920
+    lane: 1
+    type: 0
+  - tick: 356160
+    lane: 1
+    type: 1
+  - tick: 356160
+    lane: 6
+    type: 1
+  - tick: 356160
+    lane: 2
+    type: 1
+  - tick: 356400
+    lane: 1
+    type: 1
+  - tick: 356400
+    lane: 6
+    type: 1
+  - tick: 356400
+    lane: 2
+    type: 1
+  - tick: 356640
+    lane: 6
+    type: 1
+  - tick: 356640
+    lane: 2
+    type: 1
+  - tick: 356640
+    lane: 1
+    type: 1
+  - tick: 356880
+    lane: 6
+    type: 1
+  - tick: 356880
+    lane: 2
+    type: 1
+  - tick: 356880
+    lane: 1
+    type: 1
+  - tick: 357120
+    lane: 3
+    type: 1
+  - tick: 357120
+    lane: 0
+    type: 1
+  - tick: 357120
+    lane: 6
+    type: 1
+  - tick: 357840
+    lane: 0
+    type: 1
+  - tick: 357840
+    lane: 3
+    type: 1
+  - tick: 357840
+    lane: 6
+    type: 1
+  - tick: 358560
+    lane: 0
+    type: 1
+  - tick: 358560
+    lane: 3
+    type: 1
+  - tick: 359040
+    lane: 6
+    type: 1
+  - tick: 359040
+    lane: 1
+    type: 1
+  - tick: 359040
+    lane: 5
+    type: 1
+  - tick: 359040
+    lane: 3
+    type: 1
+  - tick: 360000
+    lane: 6
+    type: 1
+  - tick: 360000
+    lane: 6
+    type: 1
+  - tick: 360960
+    lane: 0
+    type: 1
+  - tick: 360960
+    lane: 5
+    type: 1
+  - tick: 360960
+    lane: 1
+    type: 1
+  - tick: 362880
+    lane: 7
+    type: 1
+  - tick: 362880
+    lane: 0
+    type: 1
+  - tick: 362880
+    lane: 5
+    type: 1
+  - tick: 362880
+    lane: 1
+    type: 1
+  - tick: 363360
+    lane: 7
+    type: 1
+  - tick: 364800
+    lane: 0
+    type: 1
+  - tick: 364800
+    lane: 5
+    type: 1
+  - tick: 364800
+    lane: 1
+    type: 1
+  - tick: 366720
+    lane: 5
+    type: 1
+  - tick: 366720
+    lane: 1
+    type: 1
+  - tick: 366720
+    lane: 0
+    type: 1
+  - tick: 367680
+    lane: 2
+    type: 1
+  - tick: 367680
+    lane: 1
+    type: 1
+  - tick: 367680
+    lane: 6
+    type: 1
+  - tick: 368160
+    lane: 2
+    type: 1
+  - tick: 368640
+    lane: 0
+    type: 1
+  - tick: 368640
+    lane: 2
+    type: 1
+  - tick: 368640
+    lane: 1
+    type: 0
+  - tick: 368640
+    lane: 5
+    type: 1
+  - tick: 369120
+    lane: 0
+    type: 1
+  - tick: 369120
+    lane: 5
+    type: 1
+  - tick: 369120
+    lane: 2
+    type: 1
+  - tick: 369120
+    lane: 1
+    type: 0
+  - tick: 369600
+    lane: 5
+    type: 1
+  - tick: 369600
+    lane: 2
+    type: 1
+  - tick: 369600
+    lane: 1
+    type: 0
+  - tick: 369600
+    lane: 0
+    type: 1
+  - tick: 370080
+    lane: 0
+    type: 1
+  - tick: 370080
+    lane: 5
+    type: 1
+  - tick: 370080
+    lane: 1
+    type: 0
+  - tick: 370080
+    lane: 2
+    type: 1
+  - tick: 370560
+    lane: 2
+    type: 1
+  - tick: 370560
+    lane: 1
+    type: 1
+  - tick: 370560
+    lane: 5
+    type: 1
+  - tick: 370560
+    lane: 0
+    type: 1
+  - tick: 371040
+    lane: 5
+    type: 1
+  - tick: 371040
+    lane: 0
+    type: 1
+  - tick: 371040
+    lane: 2
+    type: 1
+  - tick: 371040
+    lane: 1
+    type: 1
+  - tick: 371520
+    lane: 2
+    type: 1
+  - tick: 371520
+    lane: 1
+    type: 1
+  - tick: 371760
+    lane: 1
+    type: 1
+  - tick: 372000
+    lane: 2
+    type: 1
+  - tick: 372000
+    lane: 2
+    type: 1
+  - tick: 372480
+    lane: 2
+    type: 1
+  - tick: 372480
+    lane: 2
+    type: 1
+  - tick: 372960
+    lane: 1
+    type: 1
+  - tick: 372960
+    lane: 2
+    type: 1
+  - tick: 373200
+    lane: 1
+    type: 1
+  - tick: 373440
+    lane: 2
+    type: 1
+  - tick: 373440
+    lane: 2
+    type: 1
+  - tick: 373920
+    lane: 2
+    type: 1
+  - tick: 373920
+    lane: 2
+    type: 1
+  - tick: 374400
+    lane: 2
+    type: 1
+  - tick: 374400
+    lane: 0
+    type: 1
+  - tick: 374400
+    lane: 5
+    type: 1
+  - tick: 374400
+    lane: 1
+    type: 1
+  - tick: 375360
+    lane: 7
+    type: 1
+  - tick: 375360
+    lane: 2
+    type: 1
+  - tick: 375360
+    lane: 6
+    type: 1
+  - tick: 375840
+    lane: 7
+    type: 1
+  - tick: 375840
+    lane: 2
+    type: 1
+  - tick: 375840
+    lane: 2
+    type: 1
+  - tick: 376320
+    lane: 2
+    type: 1
+  - tick: 376320
+    lane: 1
+    type: 1
+  - tick: 376320
+    lane: 7
+    type: 1
+  - tick: 376320
+    lane: 2
+    type: 1
+  - tick: 376800
+    lane: 7
+    type: 1
+  - tick: 376800
+    lane: 2
+    type: 1
+  - tick: 376800
+    lane: 2
+    type: 1
+  - tick: 377280
+    lane: 7
+    type: 1
+  - tick: 377280
+    lane: 2
+    type: 1
+  - tick: 377280
+    lane: 2
+    type: 1
+  - tick: 377760
+    lane: 2
+    type: 1
+  - tick: 377760
+    lane: 7
+    type: 1
+  - tick: 377760
+    lane: 2
+    type: 1
+  - tick: 378240
+    lane: 7
+    type: 1
+  - tick: 378240
+    lane: 2
+    type: 1
+  - tick: 378240
+    lane: 2
+    type: 1
+  - tick: 378240
+    lane: 1
+    type: 1
+  - tick: 378720
+    lane: 2
+    type: 1
+  - tick: 378720
+    lane: 7
+    type: 1
+  - tick: 378720
+    lane: 2
+    type: 1
+  - tick: 379200
+    lane: 2
+    type: 1
+  - tick: 379200
+    lane: 2
+    type: 1
+  - tick: 379200
+    lane: 7
+    type: 1
+  - tick: 379680
+    lane: 7
+    type: 1
+  - tick: 379680
+    lane: 2
+    type: 1
+  - tick: 379680
+    lane: 2
+    type: 1
+  - tick: 380160
+    lane: 7
+    type: 1
+  - tick: 380160
+    lane: 2
+    type: 1
+  - tick: 380160
+    lane: 2
+    type: 1
+  - tick: 380160
+    lane: 1
+    type: 1
+  - tick: 380640
+    lane: 2
+    type: 1
+  - tick: 380640
+    lane: 2
+    type: 1
+  - tick: 380640
+    lane: 7
+    type: 1
+  - tick: 381120
+    lane: 7
+    type: 1
+  - tick: 381120
+    lane: 2
+    type: 1
+  - tick: 381120
+    lane: 2
+    type: 1
+  - tick: 381600
+    lane: 7
+    type: 1
+  - tick: 381600
+    lane: 2
+    type: 1
+  - tick: 381600
+    lane: 2
+    type: 1
+  - tick: 382080
+    lane: 1
+    type: 1
+  - tick: 382080
+    lane: 2
+    type: 1
+  - tick: 382080
+    lane: 7
+    type: 1
+  - tick: 382080
+    lane: 2
+    type: 1
+  - tick: 382560
+    lane: 7
+    type: 1
+  - tick: 382560
+    lane: 2
+    type: 1
+  - tick: 382560
+    lane: 2
+    type: 1
+  - tick: 383040
+    lane: 3
+    type: 1
+  - tick: 383040
+    lane: 0
+    type: 1
+  - tick: 383040
+    lane: 2
+    type: 1
+  - tick: 383520
+    lane: 2
+    type: 1
+  - tick: 383520
+    lane: 0
+    type: 1
+  - tick: 383520
+    lane: 3
+    type: 1
+  - tick: 384000
+    lane: 3
+    type: 1
+  - tick: 384000
+    lane: 0
+    type: 1
+  - tick: 384000
+    lane: 2
+    type: 1
+  - tick: 384000
+    lane: 1
+    type: 1
+  - tick: 384480
+    lane: 3
+    type: 1
+  - tick: 384480
+    lane: 2
+    type: 1
+  - tick: 384480
+    lane: 0
+    type: 1
+  - tick: 384960
+    lane: 2
+    type: 1
+  - tick: 384960
+    lane: 3
+    type: 1
+  - tick: 384960
+    lane: 0
+    type: 1
+  - tick: 385440
+    lane: 3
+    type: 1
+  - tick: 385440
+    lane: 0
+    type: 1
+  - tick: 385440
+    lane: 2
+    type: 1
+  - tick: 385920
+    lane: 3
+    type: 1
+  - tick: 385920
+    lane: 0
+    type: 1
+  - tick: 385920
+    lane: 2
+    type: 1
+  - tick: 385920
+    lane: 1
+    type: 1
+  - tick: 386400
+    lane: 3
+    type: 1
+  - tick: 386400
+    lane: 0
+    type: 1
+  - tick: 386400
+    lane: 2
+    type: 1
+  - tick: 386880
+    lane: 2
+    type: 1
+  - tick: 386880
+    lane: 2
+    type: 1
+  - tick: 387360
+    lane: 2
+    type: 1
+  - tick: 387360
+    lane: 2
+    type: 1
+  - tick: 387840
+    lane: 1
+    type: 1
+  - tick: 387840
+    lane: 2
+    type: 1
+  - tick: 387840
+    lane: 2
+    type: 1
+  - tick: 388320
+    lane: 2
+    type: 1
+  - tick: 388320
+    lane: 2
+    type: 1
+  - tick: 388800
+    lane: 2
+    type: 1
+  - tick: 388800
+    lane: 2
+    type: 1
+  - tick: 389280
+    lane: 2
+    type: 1
+  - tick: 389280
+    lane: 2
+    type: 1
+  - tick: 389760
+    lane: 1
+    type: 1
+  - tick: 389760
+    lane: 5
+    type: 1
+  - tick: 389760
+    lane: 2
+    type: 1
+  - tick: 389760
+    lane: 0
+    type: 1
+  - tick: 390240
+    lane: 2
+    type: 1
+  - tick: 390720
+    lane: 7
+    type: 1
+  - tick: 390720
+    lane: 2
+    type: 1
+  - tick: 390720
+    lane: 6
+    type: 1
+  - tick: 391200
+    lane: 7
+    type: 1
+  - tick: 391200
+    lane: 2
+    type: 1
+  - tick: 391680
+    lane: 1
+    type: 1
+  - tick: 391680
+    lane: 2
+    type: 1
+  - tick: 391680
+    lane: 7
+    type: 1
+  - tick: 391680
+    lane: 2
+    type: 1
+  - tick: 392160
+    lane: 7
+    type: 1
+  - tick: 392160
+    lane: 2
+    type: 1
+  - tick: 392160
+    lane: 2
+    type: 1
+  - tick: 392640
+    lane: 7
+    type: 1
+  - tick: 392640
+    lane: 2
+    type: 1
+  - tick: 392640
+    lane: 2
+    type: 1
+  - tick: 393120
+    lane: 7
+    type: 1
+  - tick: 393120
+    lane: 2
+    type: 1
+  - tick: 393120
+    lane: 2
+    type: 1
+  - tick: 393600
+    lane: 1
+    type: 1
+  - tick: 393600
+    lane: 7
+    type: 1
+  - tick: 393600
+    lane: 2
+    type: 1
+  - tick: 393600
+    lane: 2
+    type: 1
+  - tick: 394080
+    lane: 2
+    type: 1
+  - tick: 394080
+    lane: 2
+    type: 1
+  - tick: 394080
+    lane: 7
+    type: 1
+  - tick: 394560
+    lane: 7
+    type: 1
+  - tick: 394560
+    lane: 2
+    type: 1
+  - tick: 394560
+    lane: 2
+    type: 1
+  - tick: 395040
+    lane: 7
+    type: 1
+  - tick: 395040
+    lane: 2
+    type: 1
+  - tick: 395040
+    lane: 2
+    type: 1
+  - tick: 395520
+    lane: 1
+    type: 1
+  - tick: 395520
+    lane: 2
+    type: 1
+  - tick: 395520
+    lane: 2
+    type: 1
+  - tick: 395520
+    lane: 7
+    type: 1
+  - tick: 396000
+    lane: 7
+    type: 1
+  - tick: 396000
+    lane: 2
+    type: 1
+  - tick: 396000
+    lane: 2
+    type: 1
+  - tick: 396480
+    lane: 7
+    type: 1
+  - tick: 396480
+    lane: 2
+    type: 1
+  - tick: 396480
+    lane: 2
+    type: 1
+  - tick: 396960
+    lane: 2
+    type: 1
+  - tick: 396960
+    lane: 7
+    type: 1
+  - tick: 396960
+    lane: 2
+    type: 1
+  - tick: 397440
+    lane: 7
+    type: 1
+  - tick: 397440
+    lane: 2
+    type: 1
+  - tick: 397440
+    lane: 2
+    type: 1
+  - tick: 397440
+    lane: 1
+    type: 1
+  - tick: 397920
+    lane: 7
+    type: 1
+  - tick: 397920
+    lane: 2
+    type: 1
+  - tick: 397920
+    lane: 2
+    type: 1
+  - tick: 398400
+    lane: 2
+    type: 1
+  - tick: 398400
+    lane: 2
+    type: 1
+  - tick: 398880
+    lane: 2
+    type: 1
+  - tick: 398880
+    lane: 2
+    type: 1
+  - tick: 399360
+    lane: 2
+    type: 1
+  - tick: 399360
+    lane: 2
+    type: 1
+  - tick: 399360
+    lane: 1
+    type: 1
+  - tick: 399840
+    lane: 2
+    type: 1
+  - tick: 399840
+    lane: 2
+    type: 1
+  - tick: 400320
+    lane: 2
+    type: 1
+  - tick: 400320
+    lane: 2
+    type: 1
+  - tick: 400800
+    lane: 2
+    type: 1
+  - tick: 400800
+    lane: 2
+    type: 1
+  - tick: 401280
+    lane: 2
+    type: 1
+  - tick: 401280
+    lane: 2
+    type: 1
+  - tick: 401280
+    lane: 1
+    type: 1
+  - tick: 401760
+    lane: 2
+    type: 1
+  - tick: 401760
+    lane: 2
+    type: 1
+  - tick: 402240
+    lane: 2
+    type: 1
+  - tick: 402240
+    lane: 2
+    type: 1
+  - tick: 402720
+    lane: 2
+    type: 1
+  - tick: 402720
+    lane: 2
+    type: 1
+  - tick: 403200
+    lane: 2
+    type: 1
+  - tick: 403200
+    lane: 2
+    type: 1
+  - tick: 403200
+    lane: 1
+    type: 1
+  - tick: 403680
+    lane: 2
+    type: 1
+  - tick: 403680
+    lane: 2
+    type: 1
+  - tick: 404160
+    lane: 2
+    type: 1
+  - tick: 404160
+    lane: 2
+    type: 1
+  - tick: 404640
+    lane: 2
+    type: 1
+  - tick: 404640
+    lane: 0
+    type: 1
+  - tick: 404640
+    lane: 5
+    type: 1
+  - tick: 404640
+    lane: 1
+    type: 1
+  - tick: 405120
+    lane: 2
+    type: 1
+  - tick: 405120
+    lane: 0
+    type: 1
+  - tick: 405120
+    lane: 5
+    type: 1
+  - tick: 405120
+    lane: 1
+    type: 1
+  - tick: 405600
+    lane: 2
+    type: 1
+  - tick: 406080
+    lane: 3
+    type: 1
+  - tick: 406080
+    lane: 0
+    type: 1
+  - tick: 406080
+    lane: 6
+    type: 1
+  - tick: 406560
+    lane: 3
+    type: 1
+  - tick: 406560
+    lane: 0
+    type: 1
+  - tick: 407040
+    lane: 0
+    type: 1
+  - tick: 407040
+    lane: 6
+    type: 1
+  - tick: 407040
+    lane: 3
+    type: 1
+  - tick: 407040
+    lane: 1
+    type: 1
+  - tick: 407520
+    lane: 0
+    type: 1
+  - tick: 407520
+    lane: 3
+    type: 1
+  - tick: 408000
+    lane: 3
+    type: 1
+  - tick: 408000
+    lane: 0
+    type: 1
+  - tick: 408000
+    lane: 6
+    type: 1
+  - tick: 408480
+    lane: 3
+    type: 1
+  - tick: 408480
+    lane: 0
+    type: 1
+  - tick: 408960
+    lane: 3
+    type: 1
+  - tick: 408960
+    lane: 0
+    type: 1
+  - tick: 408960
+    lane: 1
+    type: 1
+  - tick: 408960
+    lane: 6
+    type: 1
+  - tick: 409440
+    lane: 3
+    type: 1
+  - tick: 409440
+    lane: 0
+    type: 1
+  - tick: 409920
+    lane: 2
+    type: 1
+  - tick: 409920
+    lane: 6
+    type: 1
+  - tick: 410400
+    lane: 2
+    type: 1
+  - tick: 410880
+    lane: 6
+    type: 1
+  - tick: 410880
+    lane: 1
+    type: 1
+  - tick: 410880
+    lane: 2
+    type: 1
+  - tick: 411360
+    lane: 2
+    type: 1
+  - tick: 411840
+    lane: 2
+    type: 1
+  - tick: 411840
+    lane: 6
+    type: 1
+  - tick: 412320
+    lane: 2
+    type: 1
+  - tick: 412800
+    lane: 2
+    type: 1
+  - tick: 412800
+    lane: 1
+    type: 1
+  - tick: 412800
+    lane: 6
+    type: 1
+  - tick: 413280
+    lane: 2
+    type: 1
+  - tick: 413760
+    lane: 3
+    type: 1
+  - tick: 413760
+    lane: 0
+    type: 1
+  - tick: 413760
+    lane: 6
+    type: 1
+  - tick: 413760
+    lane: 6
+    type: 1
+  - tick: 414240
+    lane: 3
+    type: 1
+  - tick: 414240
+    lane: 0
+    type: 1
+  - tick: 414720
+    lane: 0
+    type: 1
+  - tick: 414720
+    lane: 6
+    type: 1
+  - tick: 414720
+    lane: 3
+    type: 1
+  - tick: 414720
+    lane: 1
+    type: 1
+  - tick: 415200
+    lane: 0
+    type: 1
+  - tick: 415200
+    lane: 3
+    type: 1
+  - tick: 415680
+    lane: 3
+    type: 1
+  - tick: 415680
+    lane: 0
+    type: 1
+  - tick: 415680
+    lane: 6
+    type: 1
+  - tick: 416160
+    lane: 3
+    type: 1
+  - tick: 416160
+    lane: 0
+    type: 1
+  - tick: 416640
+    lane: 3
+    type: 1
+  - tick: 416640
+    lane: 0
+    type: 1
+  - tick: 416640
+    lane: 1
+    type: 1
+  - tick: 416640
+    lane: 6
+    type: 1
+  - tick: 417120
+    lane: 3
+    type: 1
+  - tick: 417120
+    lane: 0
+    type: 1
+  - tick: 417600
+    lane: 2
+    type: 1
+  - tick: 417600
+    lane: 6
+    type: 1
+  - tick: 418080
+    lane: 2
+    type: 1
+  - tick: 418560
+    lane: 6
+    type: 1
+  - tick: 418560
+    lane: 1
+    type: 1
+  - tick: 418560
+    lane: 2
+    type: 1
+  - tick: 419040
+    lane: 2
+    type: 1
+  - tick: 419520
+    lane: 2
+    type: 1
+  - tick: 419520
+    lane: 6
+    type: 1
+  - tick: 420000
+    lane: 2
+    type: 1
+  - tick: 420480
+    lane: 2
+    type: 1
+  - tick: 420480
+    lane: 1
+    type: 1
+  - tick: 420480
+    lane: 6
+    type: 1
+  - tick: 420960
+    lane: 2
+    type: 1
+  - tick: 421440
+    lane: 7
+    type: 1
+  - tick: 421440
+    lane: 2
+    type: 1
+  - tick: 421440
+    lane: 6
+    type: 1
+  - tick: 421440
+    lane: 6
+    type: 1
+  - tick: 421920
+    lane: 7
+    type: 1
+  - tick: 421920
+    lane: 2
+    type: 1
+  - tick: 422400
+    lane: 1
+    type: 1
+  - tick: 422400
+    lane: 6
+    type: 1
+  - tick: 422400
+    lane: 7
+    type: 1
+  - tick: 422400
+    lane: 2
+    type: 1
+  - tick: 422880
+    lane: 7
+    type: 1
+  - tick: 422880
+    lane: 2
+    type: 1
+  - tick: 423360
+    lane: 7
+    type: 1
+  - tick: 423360
+    lane: 2
+    type: 1
+  - tick: 423360
+    lane: 6
+    type: 1
+  - tick: 423840
+    lane: 7
+    type: 1
+  - tick: 423840
+    lane: 2
+    type: 1
+  - tick: 424320
+    lane: 6
+    type: 1
+  - tick: 424320
+    lane: 1
+    type: 1
+  - tick: 424320
+    lane: 2
+    type: 1
+  - tick: 424320
+    lane: 7
+    type: 1
+  - tick: 424800
+    lane: 7
+    type: 1
+  - tick: 424800
+    lane: 2
+    type: 1
+  - tick: 425280
+    lane: 6
+    type: 1
+  - tick: 425280
+    lane: 7
+    type: 1
+  - tick: 425280
+    lane: 2
+    type: 1
+  - tick: 425760
+    lane: 2
+    type: 1
+  - tick: 425760
+    lane: 7
+    type: 1
+  - tick: 426240
+    lane: 7
+    type: 1
+  - tick: 426240
+    lane: 2
+    type: 1
+  - tick: 426240
+    lane: 1
+    type: 1
+  - tick: 426240
+    lane: 6
+    type: 1
+  - tick: 426720
+    lane: 7
+    type: 1
+  - tick: 426720
+    lane: 2
+    type: 1
+  - tick: 427200
+    lane: 2
+    type: 1
+  - tick: 427200
+    lane: 6
+    type: 1
+  - tick: 427200
+    lane: 7
+    type: 1
+  - tick: 427680
+    lane: 7
+    type: 1
+  - tick: 427680
+    lane: 2
+    type: 1
+  - tick: 428160
+    lane: 7
+    type: 1
+  - tick: 428160
+    lane: 2
+    type: 1
+  - tick: 428160
+    lane: 1
+    type: 1
+  - tick: 428160
+    lane: 6
+    type: 1
+  - tick: 428640
+    lane: 7
+    type: 1
+  - tick: 428640
+    lane: 2
+    type: 1
+  - tick: 429120
+    lane: 6
+    type: 1
+  - tick: 429120
+    lane: 2
+    type: 1
+  - tick: 429600
+    lane: 2
+    type: 1
+  - tick: 430080
+    lane: 2
+    type: 1
+  - tick: 430080
+    lane: 1
+    type: 1
+  - tick: 430080
+    lane: 6
+    type: 1
+  - tick: 430560
+    lane: 2
+    type: 1
+  - tick: 431040
+    lane: 2
+    type: 1
+  - tick: 431040
+    lane: 6
+    type: 1
+  - tick: 431520
+    lane: 2
+    type: 1
+  - tick: 432000
+    lane: 2
+    type: 1
+  - tick: 432000
+    lane: 1
+    type: 1
+  - tick: 432000
+    lane: 6
+    type: 1
+  - tick: 432480
+    lane: 2
+    type: 1
+  - tick: 432960
+    lane: 2
+    type: 1
+  - tick: 432960
+    lane: 6
+    type: 1
+  - tick: 433440
+    lane: 2
+    type: 1
+  - tick: 433920
+    lane: 6
+    type: 1
+  - tick: 433920
+    lane: 2
+    type: 1
+  - tick: 433920
+    lane: 1
+    type: 1
+  - tick: 434400
+    lane: 2
+    type: 1
+  - tick: 434880
+    lane: 2
+    type: 1
+  - tick: 434880
+    lane: 6
+    type: 1
+  - tick: 435360
+    lane: 2
+    type: 1
+  - tick: 435840
+    lane: 2
+    type: 1
+  - tick: 435840
+    lane: 5
+    type: 1
+  - tick: 435840
+    lane: 1
+    type: 1
+  - tick: 436320
+    lane: 2
+    type: 1
+  - tick: 436800
+    lane: 7
+    type: 1
+  - tick: 436800
+    lane: 2
+    type: 1
+  - tick: 436800
+    lane: 6
+    type: 1
+  - tick: 437520
+    lane: 6
+    type: 1
+  - tick: 437520
+    lane: 7
+    type: 1
+  - tick: 437520
+    lane: 2
+    type: 1
+  - tick: 438240
+    lane: 6
+    type: 1
+  - tick: 438240
+    lane: 2
+    type: 1
+  - tick: 438240
+    lane: 7
+    type: 1
+  - tick: 438480
+    lane: 1
+    type: 0
+  - tick: 438720
+    lane: 6
+    type: 1
+  - tick: 438720
+    lane: 2
+    type: 1
+  - tick: 438720
+    lane: 1
+    type: 1
+  - tick: 438960
+    lane: 6
+    type: 1
+  - tick: 438960
+    lane: 2
+    type: 1
+  - tick: 438960
+    lane: 1
+    type: 1
+  - tick: 439200
+    lane: 6
+    type: 1
+  - tick: 439200
+    lane: 2
+    type: 1
+  - tick: 439200
+    lane: 1
+    type: 1
+  - tick: 439440
+    lane: 6
+    type: 1
+  - tick: 439440
+    lane: 2
+    type: 1
+  - tick: 439440
+    lane: 1
+    type: 1
+  - tick: 439680
+    lane: 2
+    type: 1
+  - tick: 439680
+    lane: 6
+    type: 1
+  - tick: 439680
+    lane: 7
+    type: 1
+  - tick: 440400
+    lane: 7
+    type: 1
+  - tick: 440400
+    lane: 2
+    type: 1
+  - tick: 440400
+    lane: 6
+    type: 1
+  - tick: 441120
+    lane: 7
+    type: 1
+  - tick: 441120
+    lane: 2
+    type: 1
+  - tick: 441120
+    lane: 6
+    type: 1
+  - tick: 441360
+    lane: 1
+    type: 0
+  - tick: 441600
+    lane: 6
+    type: 1
+  - tick: 441600
+    lane: 2
+    type: 1
+  - tick: 441600
+    lane: 1
+    type: 1
+  - tick: 441840
+    lane: 6
+    type: 1
+  - tick: 441840
+    lane: 2
+    type: 1
+  - tick: 441840
+    lane: 1
+    type: 1
+  - tick: 442080
+    lane: 2
+    type: 1
+  - tick: 442080
+    lane: 1
+    type: 1
+  - tick: 442080
+    lane: 6
+    type: 1
+  - tick: 442320
+    lane: 2
+    type: 1
+  - tick: 442320
+    lane: 1
+    type: 1
+  - tick: 442320
+    lane: 6
+    type: 1
+  - tick: 442560
+    lane: 7
+    type: 1
+  - tick: 442560
+    lane: 2
+    type: 1
+  - tick: 442560
+    lane: 7
+    type: 1
+  - tick: 442560
+    lane: 2
+    type: 1
+  - tick: 442560
+    lane: 6
+    type: 1

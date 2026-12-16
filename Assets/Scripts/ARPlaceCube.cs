@@ -62,6 +62,7 @@ public class ARPlaceCube : MonoBehaviour
 
         if (rayHits.Count > 0)
         {
+            Debug.Log($"Hit {rayHits[0].hitType} at {rayHits[0].pose.position}");
             Vector3 hitPosePosition = rayHits[0].pose.position;
             Quaternion hitPoseRotation = rayHits[0].pose.rotation;
             Instantiate(raycastManager.raycastPrefab, hitPosePosition, hitPoseRotation);

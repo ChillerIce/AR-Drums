@@ -772,6 +772,19 @@ MonoBehaviour:
   hand0Text: {fileID: 103097069}
   hand1Text: {fileID: 383362647}
   framesToConfirm: 3
+  targetCamera: {fileID: 1969388816}
+  cubePrefab: {fileID: 4340551643551122980, guid: d307e3489918e1a40aca9f5438e43e9a, type: 3}
+  spawnDistance: 1
+  cubeSize: 0.08
+  mirrorX: 0
+  flipY: 1
+  spawnCooldown: 0.25
+  imageAspect: 1.777
+  cameraVerticalFov: 45
+  realPalmSizeMeters: 0.09
+  depthScale: 1
+  minDepth: 0.2
+  maxDepth: 3
 --- !u!4 &1480729884
 Transform:
   m_ObjectHideFlags: 0
