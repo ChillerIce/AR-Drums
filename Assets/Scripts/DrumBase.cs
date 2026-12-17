@@ -15,7 +15,7 @@ public class DrumBase : MonoBehaviour
 
     }
 
-    void Hit(float velocity)
+    public void Hit(float velocity)
     {
         if (audioSource != null)
         {

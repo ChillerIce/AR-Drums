@@ -1,9 +1,14 @@
 using System.Linq;
+using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
 public class CoverFlow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler
 {
+    [Header("Info UI")]
+    [SerializeField] TextMeshProUGUI itemName;
+
+    [Header("Data")]
     [SerializeField] RectTransform[] items;
 
     [Header("Layout")]
@@ -25,13 +30,22 @@ public class CoverFlow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDra
     void Start()
     {
         position = targetIndex;
+        itemName.text = items[targetIndex].name;
         Layout();
     }
 
     void Update()
     {
         if (!dragging)
+        {
             position = Mathf.SmoothDamp(position, targetIndex, ref velocity, smoothTime);
+            itemName.color = Color.Lerp(itemName.color, Color.black, 5f * Time.deltaTime);
+        }
+        else
+        {
+            itemName.color = Color.Lerp(itemName.color, Color.clear, 10f * Time.deltaTime);
+        }
+        itemName.text = items[targetIndex].name;
         Layout();
     }
 
