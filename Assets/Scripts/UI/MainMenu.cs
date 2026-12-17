@@ -2,15 +2,17 @@ using UnityEngine;
 
 public class MainMenu : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public void GoToRhythmMode()
     {
-        
+        gameObject.SetActive(false);
+        // Load the RhythmMode scene
+        UnityEngine.SceneManagement.SceneManager.LoadScene("Rhythm Mode");
     }
 
-    // Update is called once per frame
-    void Update()
+    public void GoToFreeStyleMode()
     {
-        
+        gameObject.SetActive(false);
+        // Load the ARMode scene
+        UnityEngine.SceneManagement.SceneManager.LoadScene("Free Style Mode");
     }
 }

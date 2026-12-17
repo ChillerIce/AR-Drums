@@ -10,9 +10,11 @@ using TMPro;
 public class ARPlaceDrum : MonoBehaviour
 {
     [SerializeField] private ARRaycastManager raycastManager;
+    [SerializeField] private GameObject drumSelectionMenu;
     [SerializeField] private GameObject placementUI;
     [SerializeField] private TextMeshProUGUI placementText;
 
+    Vector2 lastTouchPos;
     bool isPlacing = false;
     bool isPlaceable = false;
     GameObject previewedObject;
@@ -57,9 +59,11 @@ public class ARPlaceDrum : MonoBehaviour
         {
             if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject()) return; // Ignore if pointer is over UI
             isPlacing = true;
+            lastTouchPos = screenPos;
+
             if (previewedObject == null)
             {
-                PreviewObject(screenPos);
+                OpenSelectionMenu();
             }
             else
             {
@@ -68,6 +72,20 @@ public class ARPlaceDrum : MonoBehaviour
         }
     }
 
+    void OpenSelectionMenu()
+    {
+        drumSelectionMenu.SetActive(true);
+    }
+
+    public void SelectDrum(GameObject drumPrefab)
+    {
+        if (previewedObject != null)
+        {
+            Destroy(previewedObject);
+        }
+        PreviewObject(lastTouchPos, drumPrefab);
+        drumSelectionMenu.SetActive(false);
+    }
     void CheckPlacementValidity()
     {
         if (previewedObject == null) return;
@@ -98,7 +116,7 @@ public class ARPlaceDrum : MonoBehaviour
         previewRenderer.material.color = previewColor;
 
     }
-    void PreviewObject(Vector2 touchPosition)
+    void PreviewObject(Vector2 touchPosition, GameObject drumPrefab)
     {
         var rayHits = new List<ARRaycastHit>();
         raycastManager.Raycast(touchPosition, rayHits);
@@ -109,7 +127,7 @@ public class ARPlaceDrum : MonoBehaviour
             Debug.Log($"Hit {rayHits[0].hitType} at {rayHits[0].pose.position}");
             Vector3 hitPosePosition = rayHits[0].pose.position;
             Quaternion hitPoseRotation = rayHits[0].pose.rotation;
-            previewedObject = Instantiate(raycastManager.raycastPrefab, hitPosePosition, hitPoseRotation);
+            previewedObject = Instantiate(drumPrefab, hitPosePosition, hitPoseRotation);
             Renderer renderer = previewedObject.GetComponentInChildren<Renderer>();
 
             if (renderer != null)

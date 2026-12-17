@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.EnhancedTouch;
@@ -36,6 +37,11 @@ public class HitInput : MonoBehaviour
             screenPos = Mouse.current.position.ReadValue();
         }
 
+        if (pressed)
+        {
+            HandleHit(screenPos);
+        }
+
 
     }
 
@@ -43,8 +49,10 @@ public class HitInput : MonoBehaviour
     {
         Ray ray = Camera.main.ScreenPointToRay(screenPos);
         RaycastHit hit;
+
         if (Physics.Raycast(ray, out hit))
         {
+            Debug.Log($"Raycasting from screen position {screenPos} into the scene. {hit.collider.name}");
             DrumBase drum = hit.collider.GetComponentInParent<DrumBase>();
             if (drum != null)
             {
