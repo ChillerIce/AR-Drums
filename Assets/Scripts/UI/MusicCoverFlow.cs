@@ -4,6 +4,7 @@ using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.EventSystems;
 
+//This entire script was AI Generated but I made some tweaks as well https://claude.ai/chat/8e4bd50c-4205-3a18-867f-27b1b16aec6e 
 public class MusicCoverFlow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler
 {
     [Header("Data")]

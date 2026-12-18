@@ -3,6 +3,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
+//This entire script was AI generated with some tweaks https://claude.ai/chat/fd070fd1-ee1e-44e5-b525-8d1737dd2dbe
 public class CoverFlow : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler
 {
     [Header("Info UI")]

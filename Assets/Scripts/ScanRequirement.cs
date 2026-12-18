@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.XR.ARFoundation;
 using UnityEngine.XR.ARSubsystems;
 
+// This was entirely AI generated with some tweaks https://claude.ai/chat/699648b4-39a4-3aea-acfc-2ab21fe6ace0
 public class ScanRequirement : MonoBehaviour
 {
     [SerializeField] ARPlaneManager planeManager;
