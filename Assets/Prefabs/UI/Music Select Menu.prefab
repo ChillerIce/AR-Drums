@@ -139,10 +139,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 9080209347148600497}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 960, y: -258.06662}
+  m_SizeDelta: {x: 1720, y: 80.64446}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1695336822188429888
 CanvasRenderer:
@@ -276,10 +276,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 9080209347148600497}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 960, y: -338.7111}
+  m_SizeDelta: {x: 1720, y: 80.64446}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6626300924184556958
 CanvasRenderer:
@@ -413,10 +413,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 9080209347148600497}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 960, y: -60.483345}
+  m_SizeDelta: {x: 1720, y: 120.96669}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3730410587148860660
 CanvasRenderer:
@@ -550,10 +550,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 9080209347148600497}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 960, y: -169.35553}
+  m_SizeDelta: {x: 1720, y: 96.77769}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2800350777163753997
 CanvasRenderer:
@@ -670,7 +670,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &4310145234386826367
 RectTransform:
   m_ObjectHideFlags: 0
@@ -880,10 +880,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 9080209347148600497}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 960, y: -439.51666}
+  m_SizeDelta: {x: 1720, y: 120.96669}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2812831663152109443
 CanvasRenderer:

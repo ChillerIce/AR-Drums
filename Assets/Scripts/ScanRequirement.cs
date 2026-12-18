@@ -6,7 +6,8 @@ public class ScanRequirement : MonoBehaviour
 {
     [SerializeField] ARPlaneManager planeManager;
     [SerializeField] GameObject scanningUI;   // "Move your phone slowly..." panel
-    [SerializeField] GameObject gameplayRoot; // everything that should wait
+    [SerializeField] GameObject switchButton;
+    [SerializeField] GameState gameState; // everything that should wait
 
     [SerializeField] float minScanSeconds = 8f;
     [SerializeField] float minTotalArea = 2f; // square meters
@@ -16,8 +17,9 @@ public class ScanRequirement : MonoBehaviour
 
     void Start()
     {
-        gameplayRoot.SetActive(false);
         scanningUI.SetActive(true);
+        switchButton.SetActive(false);
+        gameState.SetGameState(GameStateEnum.Scanning);
     }
 
     void Update()
@@ -35,7 +37,8 @@ public class ScanRequirement : MonoBehaviour
         {
             ready = true;
             scanningUI.SetActive(false);
-            gameplayRoot.SetActive(true);
+            switchButton.SetActive(true);
+            gameState.SetGameState(GameStateEnum.Edit);
         }
     }
 }
